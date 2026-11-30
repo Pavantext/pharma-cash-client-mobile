@@ -1,0 +1,280 @@
+{
+  "@@locale": "en",
+  "appName": "PharmaCash",
+  "appTagline": "Rupees that bring customers back",
+  "commonContinue": "Continue",
+  "commonSave": "Save",
+  "commonSaving": "Saving…",
+  "commonCancel": "Cancel",
+  "commonClose": "Close",
+  "commonRetry": "Try again",
+  "commonBack": "Back",
+  "commonEdit": "Edit",
+  "commonAdd": "Add",
+  "commonDone": "Done",
+  "commonCopy": "Copy",
+  "commonCopied": "Copied",
+  "commonOptional": "Optional",
+  "commonYou": "You",
+  "commonNever": "Never",
+  "commonShow": "Show",
+  "commonHide": "Hide",
+  "commonShare": "Share",
+  "languageLabel": "Language",
+  "languageEn": "English",
+  "languageKn": "ಕನ್ನಡ",
+  "languageTe": "తెలుగు",
+  "loginEyebrow": "Staff sign-in",
+  "loginTitle": "Open the counter",
+  "loginSubtitle": "Sign in with the mobile number your owner registered.",
+  "loginPhone": "Mobile number",
+  "loginPhonePlaceholder": "98765 43210",
+  "loginPassword": "Password",
+  "loginSubmit": "Sign in",
+  "loginSubmitting": "Signing in…",
+  "loginOr": "or",
+  "loginNoAccount": "New here? Your owner creates staff accounts from the Team page.",
+  "loginForgot": "Forgot your password? Ask your owner to reset it.",
+  "loginWelcome": "Welcome, {name}",
+  "@loginWelcome": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "passwordEyebrow": "First sign-in",
+  "passwordTitle": "Make the password yours",
+  "passwordSubtitle": "Your owner gave you a temporary password. Choose a new one that only you know.",
+  "passwordChangeTitle": "Change password",
+  "passwordChangeSubtitle": "You'll stay signed in here. Other devices will be signed out.",
+  "passwordCurrent": "Current password",
+  "passwordCurrentTemp": "Temporary password",
+  "passwordNext": "New password",
+  "passwordConfirm": "Type the new password again",
+  "passwordRulesLength": "At least 8 characters",
+  "passwordRulesNotDigits": "Not only numbers",
+  "passwordRulesNoPhone": "Doesn't contain your mobile number",
+  "passwordRulesNoSpaces": "No spaces at the start or end",
+  "passwordRulesDifferent": "Different from the current one",
+  "passwordRulesMatches": "Both entries match",
+  "passwordSubmit": "Save password",
+  "passwordSaved": "Password saved",
+  "branchEyebrow": "Today's counter",
+  "branchTitle": "Where are you working today?",
+  "branchSubtitle": "Tap your branch to go on duty.",
+  "branchMain": "Main branch",
+  "branchOnDuty": "On duty",
+  "branchSkip": "Skip — I'm only managing today",
+  "branchStamped": "On duty at {branch}",
+  "@branchStamped": {
+    "placeholders": {
+      "branch": {
+        "type": "String"
+      }
+    }
+  },
+  "homeGreetingMorning": "Good morning",
+  "homeGreetingAfternoon": "Good afternoon",
+  "homeGreetingEvening": "Good evening",
+  "homeOnDutyAt": "On duty at",
+  "homeSwitchBranch": "Switch branch",
+  "homeNoBranch": "No branch chosen",
+  "homeNoBranchHint": "Choose where you're working so your counter work is recorded there.",
+  "homeChooseBranch": "Choose branch",
+  "homeCounterTitle": "Counter",
+  "homeCounterHint": "Giving and redeeming PharmaCash rupees for customers comes in the next update.",
+  "homeComingNext": "Coming next",
+  "homeSetupTitle": "Set up PharmaCash",
+  "homeSetupProgress": "{done} of {total} done",
+  "@homeSetupProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeSetupDone": "All set. Your pharmacies are ready.",
+  "homeSetupBranches": "Add your branches",
+  "homeSetupStaff": "Add your first staff member",
+  "homeSetupPasswords": "Staff have set their own passwords",
+  "homeSetupGoogle": "Sign in with Google once to link it",
+  "homeTeamTitle": "Team at a glance",
+  "homeStaffCount": "{count} staff",
+  "@homeStaffCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeOpenTeam": "Open team",
+  "navHome": "Home",
+  "navTeam": "Team",
+  "navBranches": "Branches",
+  "navMe": "Me",
+  "rolesAdmin": "Owner / Admin",
+  "rolesStaff": "Counter staff",
+  "meCard": "Staff card",
+  "meGoogle": "Google linked",
+  "meGoogleNot": "Google not linked",
+  "meWorksAt": "Works at",
+  "meAllBranches": "All branches",
+  "mePreferences": "Preferences",
+  "meSecurity": "Security",
+  "meChangePassword": "Change password",
+  "meSignOut": "Sign out",
+  "meSignOutAll": "Sign out of all devices",
+  "meSignOutAllConfirm": "This signs you out on every phone and computer, including this one.",
+  "meInstall": "Install on this phone",
+  "meInstallHint": "Opens like an app, straight from your home screen.",
+  "meInstallIos": "Tap the Share button, then “Add to Home Screen”.",
+  "teamTitle": "Team",
+  "teamSubtitle": "{count} people",
+  "@teamSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "teamAll": "All",
+  "teamEveryone": "Everyone",
+  "teamAdmins": "Admins",
+  "teamStaff": "Staff",
+  "teamAdd": "Add member",
+  "teamEmpty": "No one here yet",
+  "teamEmptyHint": "Add staff so they can sign in at the counter.",
+  "teamStatusTempPassword": "Temporary password",
+  "teamStatusLocked": "Locked",
+  "teamStatusInactive": "Turned off",
+  "teamStatusGoogle": "Google",
+  "teamFormTitle": "New team member",
+  "teamFormName": "Full name",
+  "teamFormPhone": "Mobile number",
+  "teamFormEmail": "Google email",
+  "teamFormEmailHint": "Optional. Lets them sign in with Google.",
+  "teamFormRole": "Role",
+  "teamFormBranches": "Branches they work at",
+  "teamFormBranchesHint": "Admins can work at every branch.",
+  "teamFormTempPassword": "Temporary password",
+  "teamFormTempPasswordHint": "They'll replace it with their own on first sign-in.",
+  "teamFormGenerate": "New",
+  "teamFormCreate": "Create account",
+  "teamFormCreated": "{name} can now sign in",
+  "@teamFormCreated": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "teamShareTitle": "Share the sign-in details",
+  "teamShareHint": "Send these to {name} on WhatsApp or tell them in person.",
+  "@teamShareHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "teamShareMessage": "PharmaCash sign-in\nMobile: {phone}\nTemporary password: {password}\nYou'll choose your own password after signing in.",
+  "@teamShareMessage": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      },
+      "password": {
+        "type": "String"
+      }
+    }
+  },
+  "teamShareCopy": "Copy details",
+  "teamDetailDetails": "Details",
+  "teamDetailSaveChanges": "Save changes",
+  "teamDetailSaved": "Saved",
+  "teamDetailAccess": "Access",
+  "teamDetailActive": "Can sign in",
+  "teamDetailActiveHint": "Turning this off signs them out everywhere.",
+  "teamDetailResetPassword": "Reset password",
+  "teamDetailResetHint": "Gives them a new temporary password and signs them out.",
+  "teamDetailResetDone": "Password reset",
+  "teamDetailSignOutEverywhere": "Sign out of all devices",
+  "teamDetailSignOutEverywhereHint": "Use this if a phone is lost or shared.",
+  "teamDetailSignedOut": "Signed out everywhere",
+  "teamDetailLocked": "Locked after too many wrong passwords. Resetting the password unlocks it.",
+  "teamDetailLastSignIn": "Last sign-in",
+  "teamDetailNotFound": "This person isn't on your team.",
+  "branchesTitle": "Branches",
+  "branchesSubtitle": "{count} pharmacies",
+  "@branchesSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "branchesAdd": "Add branch",
+  "branchesMain": "Main branch",
+  "branchesClosed": "Closed",
+  "branchesShowClosed": "Show closed",
+  "branchesEmpty": "No branches yet",
+  "branchesFormNewTitle": "New branch",
+  "branchesFormEditTitle": "Edit branch",
+  "branchesFormCode": "Branch code",
+  "branchesFormCodeHint": "A short ID like MAYURA-CB. It can't be changed later.",
+  "branchesFormName": "Name",
+  "branchesFormArea": "Area",
+  "branchesFormAddress": "Address",
+  "branchesFormPhone": "Branch phone",
+  "branchesFormIsMain": "Main branch",
+  "branchesFormOpen": "Open",
+  "branchesFormOpenHint": "Closed branches are hidden from staff.",
+  "branchesFormCreate": "Add branch",
+  "branchesFormCreated": "{name} added",
+  "@branchesFormCreated": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "branchesFormSaved": "Saved",
+  "errorsInvalidCredentials": "That mobile number and password don't match.",
+  "errorsAccountLocked": "Too many wrong attempts. Try again in a few minutes, or ask your owner to reset your password.",
+  "errorsAccountDisabled": "This account has been turned off. Please talk to your owner.",
+  "errorsRateLimited": "Too many attempts. Please wait a minute and try again.",
+  "errorsNoBranchAccess": "You're not assigned to an open branch yet. Please ask your owner.",
+  "errorsBranchAccessDenied": "You can't work at that branch.",
+  "errorsBranchNotSelected": "Choose the branch you're working at first.",
+  "errorsPasswordChangeRequired": "Set your own password to continue.",
+  "errorsInvalidCurrentPassword": "Your current password is wrong.",
+  "errorsWeakPassword": "Please choose a stronger password.",
+  "errorsNoPasswordSet": "You sign in with Google. Ask your owner to set a password.",
+  "errorsPhoneTaken": "Someone already uses this mobile number.",
+  "errorsEmailTaken": "Someone already uses this email.",
+  "errorsBranchCodeTaken": "A branch with this code already exists.",
+  "errorsLastAdmin": "There must always be at least one active admin.",
+  "errorsCannotModifySelf": "You can't remove your own access.",
+  "errorsAdminRequired": "Only the owner or an admin can do this.",
+  "errorsGoogleAccountNotRegistered": "This Google account isn't registered. Ask your owner to add your email.",
+  "errorsGoogleEmailNotVerified": "Your Google email address isn't verified.",
+  "errorsGoogleFailed": "Google sign-in didn't work. Please try again.",
+  "errorsSessionEnded": "Your session ended. Please sign in again.",
+  "errorsOriginNotAllowed": "This app isn't allowed to reach the server yet.",
+  "errorsValidationError": "Some details look wrong. Please check and try again.",
+  "errorsNotFound": "We couldn't find that.",
+  "errorsNetwork": "Can't reach PharmaCash. Check your internet connection.",
+  "errorsGeneric": "Something went wrong. Please try again.",
+  "validationPhone": "Enter a 10-digit Indian mobile number.",
+  "validationName": "Enter a name (at least 2 letters).",
+  "validationEmail": "Enter a valid email address.",
+  "validationRequired": "This is needed.",
+  "validationBranchCode": "Use 2–32 capital letters, numbers or dashes.",
+  "validationBranchesRequired": "Pick at least one branch.",
+  "offlineTitle": "You're offline",
+  "offlineBody": "PharmaCash needs the internet to sign in and save changes. It'll work again as soon as you're back online."
+}
