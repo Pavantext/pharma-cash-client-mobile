@@ -10,7 +10,7 @@ abstract interface class RefreshTokenStore {
 
 /// Keychain (iOS) / Keystore-backed storage (Android).
 class SecureRefreshTokenStore implements RefreshTokenStore {
-  SecureRefreshTokenStore({FlutterSecureStorage? storage})
+  SecureRefreshTokenStore({FlutterSecureStorage? storage, this.key = staffKey})
     : _storage =
           storage ??
           const FlutterSecureStorage(
@@ -20,17 +20,21 @@ class SecureRefreshTokenStore implements RefreshTokenStore {
             ),
           );
 
-  static const String _key = 'pc.refresh_token';
+  /// Staff and customer sessions are kept apart, each under its own key.
+  static const String staffKey = 'pc.refresh_token';
+  static const String customerKey = 'pc.customer_refresh_token';
+
+  final String key;
   final FlutterSecureStorage _storage;
 
   @override
-  Future<String?> read() => _storage.read(key: _key);
+  Future<String?> read() => _storage.read(key: key);
 
   @override
-  Future<void> write(String token) => _storage.write(key: _key, value: token);
+  Future<void> write(String token) => _storage.write(key: key, value: token);
 
   @override
-  Future<void> clear() => _storage.delete(key: _key);
+  Future<void> clear() => _storage.delete(key: key);
 }
 
 /// For tests.
@@ -60,10 +64,12 @@ class SessionTokens {
 
   Future<String?> readRefreshToken() => _store.read();
 
-  Future<void> save(TokenResponse tokens) async {
-    final String? refresh = tokens.refreshToken;
+  Future<void> save(TokenResponse tokens) =>
+      saveRaw(access: tokens.accessToken, refresh: tokens.refreshToken);
+
+  Future<void> saveRaw({required String access, String? refresh}) async {
     if (refresh != null) await _store.write(refresh);
-    accessToken = tokens.accessToken;
+    accessToken = access;
   }
 
   Future<void> clear() async {

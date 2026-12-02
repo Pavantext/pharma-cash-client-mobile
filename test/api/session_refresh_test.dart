@@ -12,6 +12,7 @@ import 'package:pharmacash_mobile/app/data/app_session.dart';
 import 'package:pharmacash_mobile/models/session_context.dart';
 
 import '../fixtures.dart';
+import '../rewards_fixtures.dart';
 
 /// A tiny in-memory PharmaCash server: rotating refresh tokens with reuse
 /// detection, and access tokens that are only valid for the latest generation.
@@ -62,6 +63,8 @@ class FakeServer implements HttpClientAdapter {
           return _json(401, <String, dynamic>{'code': 'token_expired'});
         }
         return _json(200, sessionJson());
+      case '/wallet/me':
+        return _json(200, myWalletJson());
       default:
         return _json(404, <String, dynamic>{'code': 'not_found'});
     }

@@ -661,4 +661,671 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get offlineBody =>
       'PharmaCash needs the internet to sign in and save changes. It\'ll work again as soon as you\'re back online.';
+
+  @override
+  String get welcomeTitle => 'Who\'s using PharmaCash?';
+
+  @override
+  String get welcomeSubtitle => 'Choose once — you can switch later.';
+
+  @override
+  String get welcomeCustomerTitle => 'I\'m a customer';
+
+  @override
+  String get welcomeCustomerHint =>
+      'See your PharmaCash and pay at the counter.';
+
+  @override
+  String get welcomeStaffTitle => 'I work at the pharmacy';
+
+  @override
+  String get welcomeStaffHint => 'Sign in to the counter.';
+
+  @override
+  String get switchToCustomer => 'Use as a customer';
+
+  @override
+  String get switchToStaff => 'Pharmacy staff sign-in';
+
+  @override
+  String get navMoney => 'Money';
+
+  @override
+  String get navWallet => 'Wallet';
+
+  @override
+  String get navPay => 'Pay';
+
+  @override
+  String get counterGive => 'Give rupees';
+
+  @override
+  String get counterGiveHint => 'Reward a customer\'s purchase';
+
+  @override
+  String get counterTake => 'Take payment';
+
+  @override
+  String get counterTakeHint => 'Customer pays with PharmaCash';
+
+  @override
+  String counterBalance(String amount) {
+    return 'Your balance $amount';
+  }
+
+  @override
+  String get counterNeedsBranch =>
+      'Choose the branch you\'re working at first.';
+
+  @override
+  String get customerReady => 'Ready to use';
+
+  @override
+  String get customerArriving => 'Arriving';
+
+  @override
+  String customerExpiringSoon(String amount) {
+    return '$amount expires soon';
+  }
+
+  @override
+  String get customerNew => 'New customer';
+
+  @override
+  String get customerNewHint => 'Their wallet is created with this first give.';
+
+  @override
+  String get customerNameLabel => 'Customer\'s name';
+
+  @override
+  String get customerPhoneLabel => 'Customer\'s mobile number';
+
+  @override
+  String get counterFind => 'Find customer';
+
+  @override
+  String get amountLabel => 'Amount';
+
+  @override
+  String get amountOther => 'Other amount';
+
+  @override
+  String amountYourBalance(String amount) {
+    return 'Your balance $amount';
+  }
+
+  @override
+  String amountMaxPerGive(String amount) {
+    return 'Most per give $amount';
+  }
+
+  @override
+  String get giveTitle => 'Give PharmaCash';
+
+  @override
+  String giveSubmit(String amount) {
+    return 'Give $amount';
+  }
+
+  @override
+  String giveDoneTitle(String amount) {
+    return '$amount given';
+  }
+
+  @override
+  String giveDoneUsable(String when) {
+    return 'Usable from $when';
+  }
+
+  @override
+  String giveDoneExpires(String date) {
+    return 'Expires $date';
+  }
+
+  @override
+  String get giveUndo => 'Undo';
+
+  @override
+  String get giveUndoConfirmTitle => 'Undo this give?';
+
+  @override
+  String giveUndoConfirmBody(String amount) {
+    return 'The $amount goes back to your balance. The customer won\'t get it.';
+  }
+
+  @override
+  String giveUndone(String amount) {
+    return 'Undone. $amount is back in your balance.';
+  }
+
+  @override
+  String get giveAppCode => 'App code for the customer';
+
+  @override
+  String get giveAppCodeHint =>
+      'They use it once to set up the PharmaCash app.';
+
+  @override
+  String giveAppCodeValid(String when) {
+    return 'Valid until $when';
+  }
+
+  @override
+  String giveAppCodeMessage(String code) {
+    return 'Your PharmaCash code: $code\nOpen the PharmaCash app, choose \"I have a code from the pharmacy\" and enter your mobile number with this code.';
+  }
+
+  @override
+  String get giveAnother => 'Give another';
+
+  @override
+  String get stampGiven => 'GIVEN';
+
+  @override
+  String get stampPaid => 'PAID';
+
+  @override
+  String get collectTitle => 'Take payment';
+
+  @override
+  String get collectScan => 'Scan QR';
+
+  @override
+  String get collectPhone => 'Phone number';
+
+  @override
+  String get collectScanHint =>
+      'Point the camera at the customer\'s PharmaCash QR.';
+
+  @override
+  String get collectCameraDenied =>
+      'Camera access is off. Allow it in Settings, or use the phone number.';
+
+  @override
+  String get collectCameraUnavailable =>
+      'No camera available here. Use the phone number instead.';
+
+  @override
+  String get collectUsePhone => 'Use phone number';
+
+  @override
+  String collectAll(String amount) {
+    return 'All $amount';
+  }
+
+  @override
+  String collectSubmit(String amount) {
+    return 'Take $amount';
+  }
+
+  @override
+  String get collectSendCode => 'Send code to customer';
+
+  @override
+  String get collectAskPin => 'Ask for the customer\'s PIN';
+
+  @override
+  String get collectCodeTitle => 'Enter the customer\'s code';
+
+  @override
+  String get collectCodeHint =>
+      'We sent a 6-digit code to the customer on WhatsApp.';
+
+  @override
+  String collectCodeExpires(String time) {
+    return 'Code expires in $time';
+  }
+
+  @override
+  String get collectPinTitle => 'Customer enters their PIN';
+
+  @override
+  String get collectPinHint => 'Hand the phone to the customer.';
+
+  @override
+  String get collectConfirm => 'Confirm payment';
+
+  @override
+  String collectDoneTitle(String amount) {
+    return '$amount paid';
+  }
+
+  @override
+  String collectDoneRemaining(String amount) {
+    return '$amount left in their wallet';
+  }
+
+  @override
+  String get collectAnother => 'Take another payment';
+
+  @override
+  String get walletTitle => 'Your PharmaCash';
+
+  @override
+  String get walletBalanceHint => 'Rupees you can give to customers';
+
+  @override
+  String get walletRecent => 'Recent';
+
+  @override
+  String get walletEmpty => 'Nothing yet';
+
+  @override
+  String get walletEmptyHint =>
+      'Ask your owner to send you PharmaCash to give.';
+
+  @override
+  String get ledgerIssue => 'Received from owner';
+
+  @override
+  String get ledgerRecall => 'Taken back by owner';
+
+  @override
+  String get ledgerGive => 'Given to customer';
+
+  @override
+  String get ledgerGiveCancel => 'Give undone';
+
+  @override
+  String get ledgerRedeem => 'Customer paid';
+
+  @override
+  String get ledgerRedeemReverse => 'Payment reversed';
+
+  @override
+  String ledgerBy(String name) {
+    return 'by $name';
+  }
+
+  @override
+  String ledgerBalanceAfter(String amount) {
+    return 'Balance $amount';
+  }
+
+  @override
+  String get moneyTitle => 'Money';
+
+  @override
+  String get moneySubtitle => 'PharmaCash across your pharmacies';
+
+  @override
+  String get moneyDays7 => '7 days';
+
+  @override
+  String get moneyDays30 => '30 days';
+
+  @override
+  String get moneyDays90 => '90 days';
+
+  @override
+  String get moneyGiven => 'Given';
+
+  @override
+  String get moneyRedeemed => 'Spent by customers';
+
+  @override
+  String get moneyExpired => 'Expired';
+
+  @override
+  String get moneyIssued => 'Created';
+
+  @override
+  String get moneyStaffFloat => 'With staff';
+
+  @override
+  String get moneyCustomerAvailable => 'Ready with customers';
+
+  @override
+  String get moneyCustomerPending => 'Arriving';
+
+  @override
+  String get moneyCustomers => 'Customers';
+
+  @override
+  String moneyNewCustomers(String count) {
+    return '$count new';
+  }
+
+  @override
+  String get moneyByBranch => 'By branch';
+
+  @override
+  String get moneyStaff => 'Staff balances';
+
+  @override
+  String get moneySend => 'Send rupees';
+
+  @override
+  String get moneyTakeBack => 'Take back';
+
+  @override
+  String moneySendTitle(String name) {
+    return 'Send rupees to $name';
+  }
+
+  @override
+  String moneyTakeBackTitle(String name) {
+    return 'Take back from $name';
+  }
+
+  @override
+  String get moneyNote => 'Note';
+
+  @override
+  String moneySent(String amount, String name) {
+    return '$amount sent to $name';
+  }
+
+  @override
+  String moneyTakenBack(String amount, String name) {
+    return '$amount taken back from $name';
+  }
+
+  @override
+  String get moneyLedger => 'All movements';
+
+  @override
+  String get moneyFilterAll => 'All';
+
+  @override
+  String get moneyLoadMore => 'Load more';
+
+  @override
+  String get moneyReverse => 'Reverse';
+
+  @override
+  String get moneyReverseTitle => 'Reverse this payment?';
+
+  @override
+  String get moneyReverseHint => 'The customer gets the rupees back.';
+
+  @override
+  String get moneyReverseReason => 'Reason';
+
+  @override
+  String get moneyReversed => 'Payment reversed';
+
+  @override
+  String get moneyMaxGive => 'Most per give';
+
+  @override
+  String get moneyMaxGiveHint => 'Leave empty for no limit.';
+
+  @override
+  String get moneyNoLimit => 'No limit';
+
+  @override
+  String get moneySaved => 'Saved';
+
+  @override
+  String get moneyLast30 => 'Last 30 days';
+
+  @override
+  String get customerLoginTitle => 'Your PharmaCash';
+
+  @override
+  String get customerLoginSubtitle =>
+      'Sign in with your mobile number to see your rupees and pay at the counter.';
+
+  @override
+  String get customerSendCode => 'Send code on WhatsApp';
+
+  @override
+  String get customerCodeLabel => '6-digit code';
+
+  @override
+  String customerCodeSent(String phone) {
+    return 'We sent a code to $phone on WhatsApp.';
+  }
+
+  @override
+  String customerResendIn(String seconds) {
+    return 'Send again in ${seconds}s';
+  }
+
+  @override
+  String get customerResend => 'Send again';
+
+  @override
+  String get customerVerify => 'Sign in';
+
+  @override
+  String get customerChangeNumber => 'Change number';
+
+  @override
+  String get customerHaveCode => 'I have a code from the pharmacy';
+
+  @override
+  String get customerActivateTitle => 'Set up with your code';
+
+  @override
+  String get customerActivationCode => 'Code from the pharmacy';
+
+  @override
+  String get customerChoosePin => 'Choose a 4-digit PIN';
+
+  @override
+  String get customerConfirmPin => 'Type the PIN again';
+
+  @override
+  String get customerPinMismatch => 'The PINs don\'t match.';
+
+  @override
+  String get customerActivate => 'Set up wallet';
+
+  @override
+  String get customerPinLogin => 'Sign in with PIN';
+
+  @override
+  String get customerPin => 'PIN';
+
+  @override
+  String get customerReadyToUse => 'ready to use';
+
+  @override
+  String get customerWalletEmptyTitle => 'No PharmaCash yet';
+
+  @override
+  String get customerWalletEmptyHint =>
+      'Shop at our pharmacies to earn rupees for your next visit.';
+
+  @override
+  String customerArrives(String amount, String when) {
+    return '$amount arrives $when';
+  }
+
+  @override
+  String customerArrivesIn(String time) {
+    return 'in $time';
+  }
+
+  @override
+  String customerExpiringNote(String amount, String date) {
+    return '$amount expires on $date. Use it soon.';
+  }
+
+  @override
+  String get customerPayCta => 'Pay at the counter';
+
+  @override
+  String get customerRupees => 'Your rupees';
+
+  @override
+  String customerLotFrom(String branch) {
+    return 'From $branch';
+  }
+
+  @override
+  String customerLotExpires(String date) {
+    return 'Expires $date';
+  }
+
+  @override
+  String customerLotArrives(String when) {
+    return 'Usable from $when';
+  }
+
+  @override
+  String get customerActivity => 'Activity';
+
+  @override
+  String get activityReceived => 'Received';
+
+  @override
+  String get activitySpent => 'Paid';
+
+  @override
+  String get activityCancelled => 'Cancelled';
+
+  @override
+  String get activityRefunded => 'Refunded';
+
+  @override
+  String get customerPayTitle => 'Show this at the counter';
+
+  @override
+  String get customerPayHint => 'The pharmacist scans it to take your payment.';
+
+  @override
+  String customerPayRefreshing(String seconds) {
+    return 'New code in ${seconds}s';
+  }
+
+  @override
+  String customerPayAvailable(String amount) {
+    return '$amount ready to use';
+  }
+
+  @override
+  String get customerMeCard => 'Wallet card';
+
+  @override
+  String get customerNameField => 'Your name';
+
+  @override
+  String get customerAddName => 'Add your name';
+
+  @override
+  String get customerChangePin => 'Change PIN';
+
+  @override
+  String get customerCurrentPin => 'Current PIN';
+
+  @override
+  String get customerNewPin => 'New PIN';
+
+  @override
+  String get customerPinChanged => 'PIN changed';
+
+  @override
+  String get customerSignOut => 'Sign out';
+
+  @override
+  String timeTodayAt(String time) {
+    return 'today at $time';
+  }
+
+  @override
+  String timeTomorrowAt(String time) {
+    return 'tomorrow at $time';
+  }
+
+  @override
+  String get errorsInsufficientFloat =>
+      'You don\'t have enough PharmaCash to give. Ask your owner to top you up.';
+
+  @override
+  String get errorsAmountTooLarge =>
+      'That\'s more than the most you can give in one go.';
+
+  @override
+  String get errorsCannotGiveToSelf =>
+      'You can\'t give PharmaCash to your own number.';
+
+  @override
+  String get errorsInsufficientBalance =>
+      'The customer doesn\'t have that much PharmaCash ready to use.';
+
+  @override
+  String get errorsQrInvalid => 'This isn\'t a PharmaCash payment code.';
+
+  @override
+  String get errorsQrExpired =>
+      'This code has expired. Ask the customer to show a fresh one.';
+
+  @override
+  String get errorsQrUsed => 'This code was already used. Ask for a fresh one.';
+
+  @override
+  String get errorsOtpInvalid => 'That code isn\'t right.';
+
+  @override
+  String get errorsOtpExpired => 'This code has expired. Start again.';
+
+  @override
+  String get errorsOtpTooManyAttempts => 'Too many wrong tries. Start again.';
+
+  @override
+  String get errorsOtpRateLimited =>
+      'Too many codes. Please wait a little and try again.';
+
+  @override
+  String get errorsOtpSendFailed =>
+      'Couldn\'t send the WhatsApp code. Try again.';
+
+  @override
+  String get errorsPinInvalid => 'That PIN isn\'t right.';
+
+  @override
+  String get errorsPinLocked => 'Too many wrong PINs. Try again later.';
+
+  @override
+  String get errorsPinNotSet => 'This customer hasn\'t set a wallet PIN yet.';
+
+  @override
+  String get errorsCustomerNotFound =>
+      'No PharmaCash wallet for this number yet.';
+
+  @override
+  String get errorsChannelDisabled => 'This sign-in method is turned off.';
+
+  @override
+  String get errorsCreditNotCancellable =>
+      'The customer can already use these rupees, so it can\'t be undone.';
+
+  @override
+  String get errorsCreditAlreadyCancelled => 'This was already undone.';
+
+  @override
+  String get errorsRedemptionAlreadyReversed =>
+      'This payment was already reversed.';
+
+  @override
+  String get errorsDuplicateRequest =>
+      'This was already sent. Check before trying again.';
+
+  @override
+  String get errorsActivationInvalid => 'That activation code isn\'t right.';
+
+  @override
+  String get errorsActivationExpired =>
+      'This code has expired. Ask at the pharmacy for a new one.';
+
+  @override
+  String get errorsWeakPin => 'Choose a PIN that\'s harder to guess.';
+
+  @override
+  String get customerPinLoginFailed => 'That number and PIN don\'t match.';
+
+  @override
+  String get validationPin => 'Enter 4 digits.';
+
+  @override
+  String get validationAmount => 'Enter an amount.';
+
+  @override
+  String get validationOtp => 'Enter the 6-digit code.';
+
+  @override
+  String get validationActivationCode => 'Enter the 8-character code.';
 }

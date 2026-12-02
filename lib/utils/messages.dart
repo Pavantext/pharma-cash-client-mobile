@@ -46,6 +46,31 @@ String? knownErrorMessage(String code, AppLocalizations l) => switch (code) {
   'not_found' => l.errorsNotFound,
   'network' => l.errorsNetwork,
   'generic' => l.errorsGeneric,
+  // Rewards
+  'insufficient_float' => l.errorsInsufficientFloat,
+  'amount_too_large' => l.errorsAmountTooLarge,
+  'cannot_give_to_self' => l.errorsCannotGiveToSelf,
+  'insufficient_balance' => l.errorsInsufficientBalance,
+  'qr_invalid' => l.errorsQrInvalid,
+  'qr_expired' => l.errorsQrExpired,
+  'qr_used' => l.errorsQrUsed,
+  'otp_invalid' => l.errorsOtpInvalid,
+  'otp_expired' => l.errorsOtpExpired,
+  'otp_too_many_attempts' => l.errorsOtpTooManyAttempts,
+  'otp_rate_limited' => l.errorsOtpRateLimited,
+  'otp_send_failed' => l.errorsOtpSendFailed,
+  'pin_invalid' => l.errorsPinInvalid,
+  'pin_locked' => l.errorsPinLocked,
+  'pin_not_set' => l.errorsPinNotSet,
+  'customer_not_found' => l.errorsCustomerNotFound,
+  'channel_disabled' => l.errorsChannelDisabled,
+  'credit_not_cancellable' => l.errorsCreditNotCancellable,
+  'credit_already_cancelled' => l.errorsCreditAlreadyCancelled,
+  'redemption_already_reversed' => l.errorsRedemptionAlreadyReversed,
+  'duplicate_request' => l.errorsDuplicateRequest,
+  'activation_invalid' => l.errorsActivationInvalid,
+  'activation_expired' => l.errorsActivationExpired,
+  'weak_pin' => l.errorsWeakPin,
   _ => null,
 };
 
@@ -69,6 +94,15 @@ String errorMessage(Object? error, AppLocalizations l) {
   };
 }
 
+/// Same as [errorMessage], with customer sign-in wording: a wrong PIN
+/// sign-in says "number and PIN don't match" rather than the staff text.
+String customerErrorMessage(Object? error, AppLocalizations l) {
+  if (error is ApiException && error.code == 'invalid_credentials') {
+    return l.customerPinLoginFailed;
+  }
+  return errorMessage(error, l);
+}
+
 /// Client-side validation keys (from utils/validation.dart) → text.
 String validationMessage(String key, AppLocalizations l) => switch (key) {
   'phone' => l.validationPhone,
@@ -77,6 +111,11 @@ String validationMessage(String key, AppLocalizations l) => switch (key) {
   'branchCode' => l.validationBranchCode,
   'branchesRequired' => l.validationBranchesRequired,
   'weakPassword' => l.errorsWeakPassword,
+  'pin' => l.validationPin,
+  'weakPin' => l.errorsWeakPin,
+  'amount' => l.validationAmount,
+  'otp' => l.validationOtp,
+  'activationCode' => l.validationActivationCode,
   _ => l.validationRequired,
 };
 
@@ -88,3 +127,7 @@ String passwordRuleLabel(PasswordRuleId id, AppLocalizations l) => switch (id) {
   PasswordRuleId.different => l.passwordRulesDifferent,
   PasswordRuleId.matches => l.passwordRulesMatches,
 };
+
+/// [errorMessage] for an optional error (null when there is none).
+String? errorTextOrNull(Object? error, AppLocalizations l) =>
+    error == null ? null : errorMessage(error, l);

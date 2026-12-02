@@ -2,8 +2,11 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:pharmacash_mobile/app/auth/customer_session_controller.dart';
 import 'package:pharmacash_mobile/app/auth/session_controller.dart';
+import 'package:pharmacash_mobile/app/data/app_mode.dart';
 import 'package:pharmacash_mobile/app/data/app_session.dart';
+import 'package:pharmacash_mobile/app/data/customer_session.dart';
 import 'package:pharmacash_mobile/ui/core/components/components.dart';
 import 'package:pharmacash_mobile/ui/core/design_system/design_system.dart';
 import 'package:pharmacash_mobile/ui/core/language/l10n.dart';
@@ -38,13 +41,22 @@ class _SplashScreenState extends State<SplashScreen>
   @override
   Widget build(BuildContext context) {
     final AppSession session = context.read<AppSession>();
+    final CustomerSession customerSession = context.read<CustomerSession>();
+    final AppModeStore modeStore = context.read<AppModeStore>();
     return Scaffold(
       body: PaperBackground(
         child: Center(
           child: ListenableBuilder(
-            listenable: session,
+            listenable: Listenable.merge(<Listenable>[
+              session,
+              customerSession,
+              modeStore,
+            ]),
             builder: (BuildContext context, Widget? _) {
-              final bool offline = session.status == SessionStatus.unreachable;
+              final bool customer = modeStore.mode == AppMode.customer;
+              final bool offline =
+                  (customer ? customerSession.status : session.status) ==
+                  SessionStatus.unreachable;
               return Column(
                 mainAxisSize: MainAxisSize.min,
                 children: <Widget>[
@@ -73,7 +85,11 @@ class _SplashScreenState extends State<SplashScreen>
                       label: context.l10n.commonRetry,
                       expand: false,
                       onPressed: () => unawaited(
-                        context.read<SessionController>().restore(),
+                        customer
+                            ? context
+                                  .read<CustomerSessionController>()
+                                  .restore()
+                            : context.read<SessionController>().restore(),
                       ),
                     ),
                   ],

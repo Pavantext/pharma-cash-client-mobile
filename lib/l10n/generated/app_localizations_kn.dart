@@ -669,4 +669,673 @@ class AppLocalizationsKn extends AppLocalizations {
   @override
   String get offlineBody =>
       'ಸೈನ್ ಇನ್ ಮಾಡಲು ಮತ್ತು ಬದಲಾವಣೆ ಉಳಿಸಲು PharmaCash ಗೆ ಇಂಟರ್ನೆಟ್ ಬೇಕು. ನೀವು ಮತ್ತೆ ಆನ್‌ಲೈನ್ ಬಂದ ತಕ್ಷಣ ಕೆಲಸ ಮಾಡುತ್ತದೆ.';
+
+  @override
+  String get welcomeTitle => 'PharmaCash ಬಳಸುತ್ತಿರುವವರು ಯಾರು?';
+
+  @override
+  String get welcomeSubtitle => 'ಒಮ್ಮೆ ಆರಿಸಿ — ನಂತರ ಬದಲಿಸಬಹುದು.';
+
+  @override
+  String get welcomeCustomerTitle => 'ನಾನು ಗ್ರಾಹಕ';
+
+  @override
+  String get welcomeCustomerHint =>
+      'ನಿಮ್ಮ PharmaCash ನೋಡಿ ಮತ್ತು ಕೌಂಟರ್‌ನಲ್ಲಿ ಪಾವತಿಸಿ.';
+
+  @override
+  String get welcomeStaffTitle => 'ನಾನು ಔಷಧಾಲಯದಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ';
+
+  @override
+  String get welcomeStaffHint => 'ಕೌಂಟರ್‌ಗೆ ಸೈನ್ ಇನ್ ಮಾಡಿ.';
+
+  @override
+  String get switchToCustomer => 'ಗ್ರಾಹಕರಾಗಿ ಬಳಸಿ';
+
+  @override
+  String get switchToStaff => 'ಔಷಧಾಲಯ ಸಿಬ್ಬಂದಿ ಸೈನ್ ಇನ್';
+
+  @override
+  String get navMoney => 'ಹಣ';
+
+  @override
+  String get navWallet => 'ವಾಲೆಟ್';
+
+  @override
+  String get navPay => 'ಪಾವತಿ';
+
+  @override
+  String get counterGive => 'ರೂಪಾಯಿ ನೀಡಿ';
+
+  @override
+  String get counterGiveHint => 'ಗ್ರಾಹಕರ ಖರೀದಿಗೆ ಬಹುಮಾನ ನೀಡಿ';
+
+  @override
+  String get counterTake => 'ಪಾವತಿ ಸ್ವೀಕರಿಸಿ';
+
+  @override
+  String get counterTakeHint => 'ಗ್ರಾಹಕರು PharmaCash ನಿಂದ ಪಾವತಿಸುತ್ತಾರೆ';
+
+  @override
+  String counterBalance(String amount) {
+    return 'ನಿಮ್ಮ ಬಾಕಿ $amount';
+  }
+
+  @override
+  String get counterNeedsBranch =>
+      'ಮೊದಲು ನೀವು ಕೆಲಸ ಮಾಡುತ್ತಿರುವ ಶಾಖೆಯನ್ನು ಆರಿಸಿ.';
+
+  @override
+  String get customerReady => 'ಬಳಸಲು ಸಿದ್ಧ';
+
+  @override
+  String get customerArriving => 'ಬರಲಿದೆ';
+
+  @override
+  String customerExpiringSoon(String amount) {
+    return '$amount ಶೀಘ್ರದಲ್ಲೇ ಅವಧಿ ಮುಗಿಯುತ್ತದೆ';
+  }
+
+  @override
+  String get customerNew => 'ಹೊಸ ಗ್ರಾಹಕ';
+
+  @override
+  String get customerNewHint =>
+      'ಈ ಮೊದಲ ನೀಡಿಕೆಯೊಂದಿಗೆ ಅವರ ವಾಲೆಟ್ ರಚನೆಯಾಗುತ್ತದೆ.';
+
+  @override
+  String get customerNameLabel => 'ಗ್ರಾಹಕರ ಹೆಸರು';
+
+  @override
+  String get customerPhoneLabel => 'ಗ್ರಾಹಕರ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ';
+
+  @override
+  String get counterFind => 'ಗ್ರಾಹಕರನ್ನು ಹುಡುಕಿ';
+
+  @override
+  String get amountLabel => 'ಮೊತ್ತ';
+
+  @override
+  String get amountOther => 'ಬೇರೆ ಮೊತ್ತ';
+
+  @override
+  String amountYourBalance(String amount) {
+    return 'ನಿಮ್ಮ ಬಾಕಿ $amount';
+  }
+
+  @override
+  String amountMaxPerGive(String amount) {
+    return 'ಒಮ್ಮೆಗೆ ಗರಿಷ್ಠ $amount';
+  }
+
+  @override
+  String get giveTitle => 'PharmaCash ನೀಡಿ';
+
+  @override
+  String giveSubmit(String amount) {
+    return '$amount ನೀಡಿ';
+  }
+
+  @override
+  String giveDoneTitle(String amount) {
+    return '$amount ನೀಡಲಾಗಿದೆ';
+  }
+
+  @override
+  String giveDoneUsable(String when) {
+    return '$when ರಿಂದ ಬಳಸಬಹುದು';
+  }
+
+  @override
+  String giveDoneExpires(String date) {
+    return '$date ರಂದು ಅವಧಿ ಮುಗಿಯುತ್ತದೆ';
+  }
+
+  @override
+  String get giveUndo => 'ರದ್ದುಮಾಡಿ';
+
+  @override
+  String get giveUndoConfirmTitle => 'ಈ ನೀಡಿಕೆಯನ್ನು ರದ್ದುಮಾಡಬೇಕೇ?';
+
+  @override
+  String giveUndoConfirmBody(String amount) {
+    return '$amount ನಿಮ್ಮ ಬಾಕಿಗೆ ಹಿಂತಿರುಗುತ್ತದೆ. ಗ್ರಾಹಕರಿಗೆ ಸಿಗುವುದಿಲ್ಲ.';
+  }
+
+  @override
+  String giveUndone(String amount) {
+    return 'ರದ್ದಾಗಿದೆ. $amount ನಿಮ್ಮ ಬಾಕಿಗೆ ಹಿಂತಿರುಗಿದೆ.';
+  }
+
+  @override
+  String get giveAppCode => 'ಗ್ರಾಹಕರಿಗೆ ಆ್ಯಪ್ ಕೋಡ್';
+
+  @override
+  String get giveAppCodeHint =>
+      'PharmaCash ಆ್ಯಪ್ ಸಿದ್ಧಪಡಿಸಲು ಅವರು ಇದನ್ನು ಒಮ್ಮೆ ಬಳಸುತ್ತಾರೆ.';
+
+  @override
+  String giveAppCodeValid(String when) {
+    return '$when ವರೆಗೆ ಮಾನ್ಯ';
+  }
+
+  @override
+  String giveAppCodeMessage(String code) {
+    return 'ನಿಮ್ಮ PharmaCash ಕೋಡ್: $code\nPharmaCash ಆ್ಯಪ್ ತೆರೆದು \"ಔಷಧಾಲಯದಿಂದ ಕೋಡ್ ಇದೆ\" ಆರಿಸಿ, ನಿಮ್ಮ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ಮತ್ತು ಈ ಕೋಡ್ ನಮೂದಿಸಿ.';
+  }
+
+  @override
+  String get giveAnother => 'ಇನ್ನೊಂದು ನೀಡಿ';
+
+  @override
+  String get stampGiven => 'ನೀಡಲಾಗಿದೆ';
+
+  @override
+  String get stampPaid => 'ಪಾವತಿಯಾಗಿದೆ';
+
+  @override
+  String get collectTitle => 'ಪಾವತಿ ಸ್ವೀಕರಿಸಿ';
+
+  @override
+  String get collectScan => 'QR ಸ್ಕ್ಯಾನ್';
+
+  @override
+  String get collectPhone => 'ಫೋನ್ ಸಂಖ್ಯೆ';
+
+  @override
+  String get collectScanHint =>
+      'ಗ್ರಾಹಕರ PharmaCash QR ಕಡೆಗೆ ಕ್ಯಾಮೆರಾ ಹಿಡಿಯಿರಿ.';
+
+  @override
+  String get collectCameraDenied =>
+      'ಕ್ಯಾಮೆರಾ ಅನುಮತಿ ಆಫ್ ಆಗಿದೆ. ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಅನುಮತಿಸಿ, ಅಥವಾ ಫೋನ್ ಸಂಖ್ಯೆ ಬಳಸಿ.';
+
+  @override
+  String get collectCameraUnavailable =>
+      'ಇಲ್ಲಿ ಕ್ಯಾಮೆರಾ ಇಲ್ಲ. ಬದಲಿಗೆ ಫೋನ್ ಸಂಖ್ಯೆ ಬಳಸಿ.';
+
+  @override
+  String get collectUsePhone => 'ಫೋನ್ ಸಂಖ್ಯೆ ಬಳಸಿ';
+
+  @override
+  String collectAll(String amount) {
+    return 'ಎಲ್ಲಾ $amount';
+  }
+
+  @override
+  String collectSubmit(String amount) {
+    return '$amount ಸ್ವೀಕರಿಸಿ';
+  }
+
+  @override
+  String get collectSendCode => 'ಗ್ರಾಹಕರಿಗೆ ಕೋಡ್ ಕಳುಹಿಸಿ';
+
+  @override
+  String get collectAskPin => 'ಗ್ರಾಹಕರ PIN ಕೇಳಿ';
+
+  @override
+  String get collectCodeTitle => 'ಗ್ರಾಹಕರ ಕೋಡ್ ನಮೂದಿಸಿ';
+
+  @override
+  String get collectCodeHint =>
+      'ಗ್ರಾಹಕರಿಗೆ WhatsApp ನಲ್ಲಿ 6 ಅಂಕೆಗಳ ಕೋಡ್ ಕಳುಹಿಸಿದ್ದೇವೆ.';
+
+  @override
+  String collectCodeExpires(String time) {
+    return 'ಕೋಡ್ $time ರಲ್ಲಿ ಅವಧಿ ಮುಗಿಯುತ್ತದೆ';
+  }
+
+  @override
+  String get collectPinTitle => 'ಗ್ರಾಹಕರು ತಮ್ಮ PIN ನಮೂದಿಸುತ್ತಾರೆ';
+
+  @override
+  String get collectPinHint => 'ಫೋನನ್ನು ಗ್ರಾಹಕರಿಗೆ ನೀಡಿ.';
+
+  @override
+  String get collectConfirm => 'ಪಾವತಿ ದೃಢೀಕರಿಸಿ';
+
+  @override
+  String collectDoneTitle(String amount) {
+    return '$amount ಪಾವತಿಯಾಗಿದೆ';
+  }
+
+  @override
+  String collectDoneRemaining(String amount) {
+    return 'ಅವರ ವಾಲೆಟ್‌ನಲ್ಲಿ $amount ಉಳಿದಿದೆ';
+  }
+
+  @override
+  String get collectAnother => 'ಇನ್ನೊಂದು ಪಾವತಿ ಸ್ವೀಕರಿಸಿ';
+
+  @override
+  String get walletTitle => 'ನಿಮ್ಮ PharmaCash';
+
+  @override
+  String get walletBalanceHint => 'ನೀವು ಗ್ರಾಹಕರಿಗೆ ನೀಡಬಹುದಾದ ರೂಪಾಯಿಗಳು';
+
+  @override
+  String get walletRecent => 'ಇತ್ತೀಚಿನವು';
+
+  @override
+  String get walletEmpty => 'ಇನ್ನೂ ಏನೂ ಇಲ್ಲ';
+
+  @override
+  String get walletEmptyHint =>
+      'ನೀಡಲು PharmaCash ಕಳುಹಿಸುವಂತೆ ನಿಮ್ಮ ಮಾಲೀಕರನ್ನು ಕೇಳಿ.';
+
+  @override
+  String get ledgerIssue => 'ಮಾಲೀಕರಿಂದ ಬಂದಿದೆ';
+
+  @override
+  String get ledgerRecall => 'ಮಾಲೀಕರು ಹಿಂಪಡೆದರು';
+
+  @override
+  String get ledgerGive => 'ಗ್ರಾಹಕರಿಗೆ ನೀಡಲಾಗಿದೆ';
+
+  @override
+  String get ledgerGiveCancel => 'ನೀಡಿಕೆ ರದ್ದಾಗಿದೆ';
+
+  @override
+  String get ledgerRedeem => 'ಗ್ರಾಹಕರು ಪಾವತಿಸಿದರು';
+
+  @override
+  String get ledgerRedeemReverse => 'ಪಾವತಿ ಹಿಂತಿರುಗಿಸಲಾಗಿದೆ';
+
+  @override
+  String ledgerBy(String name) {
+    return '$name ಅವರಿಂದ';
+  }
+
+  @override
+  String ledgerBalanceAfter(String amount) {
+    return 'ಬಾಕಿ $amount';
+  }
+
+  @override
+  String get moneyTitle => 'ಹಣ';
+
+  @override
+  String get moneySubtitle => 'ನಿಮ್ಮ ಔಷಧಾಲಯಗಳಾದ್ಯಂತ PharmaCash';
+
+  @override
+  String get moneyDays7 => '7 ದಿನ';
+
+  @override
+  String get moneyDays30 => '30 ದಿನ';
+
+  @override
+  String get moneyDays90 => '90 ದಿನ';
+
+  @override
+  String get moneyGiven => 'ನೀಡಿದ್ದು';
+
+  @override
+  String get moneyRedeemed => 'ಗ್ರಾಹಕರು ಬಳಸಿದ್ದು';
+
+  @override
+  String get moneyExpired => 'ಅವಧಿ ಮುಗಿದದ್ದು';
+
+  @override
+  String get moneyIssued => 'ರಚಿಸಿದ್ದು';
+
+  @override
+  String get moneyStaffFloat => 'ಸಿಬ್ಬಂದಿ ಬಳಿ';
+
+  @override
+  String get moneyCustomerAvailable => 'ಗ್ರಾಹಕರ ಬಳಿ ಸಿದ್ಧ';
+
+  @override
+  String get moneyCustomerPending => 'ಬರಲಿದೆ';
+
+  @override
+  String get moneyCustomers => 'ಗ್ರಾಹಕರು';
+
+  @override
+  String moneyNewCustomers(String count) {
+    return '$count ಹೊಸಬರು';
+  }
+
+  @override
+  String get moneyByBranch => 'ಶಾಖೆಯ ಪ್ರಕಾರ';
+
+  @override
+  String get moneyStaff => 'ಸಿಬ್ಬಂದಿ ಬಾಕಿ';
+
+  @override
+  String get moneySend => 'ರೂಪಾಯಿ ಕಳುಹಿಸಿ';
+
+  @override
+  String get moneyTakeBack => 'ಹಿಂಪಡೆಯಿರಿ';
+
+  @override
+  String moneySendTitle(String name) {
+    return '$name ಅವರಿಗೆ ರೂಪಾಯಿ ಕಳುಹಿಸಿ';
+  }
+
+  @override
+  String moneyTakeBackTitle(String name) {
+    return '$name ಅವರಿಂದ ಹಿಂಪಡೆಯಿರಿ';
+  }
+
+  @override
+  String get moneyNote => 'ಟಿಪ್ಪಣಿ';
+
+  @override
+  String moneySent(String amount, String name) {
+    return '$name ಅವರಿಗೆ $amount ಕಳುಹಿಸಲಾಗಿದೆ';
+  }
+
+  @override
+  String moneyTakenBack(String amount, String name) {
+    return '$name ಅವರಿಂದ $amount ಹಿಂಪಡೆಯಲಾಗಿದೆ';
+  }
+
+  @override
+  String get moneyLedger => 'ಎಲ್ಲಾ ವಹಿವಾಟುಗಳು';
+
+  @override
+  String get moneyFilterAll => 'ಎಲ್ಲಾ';
+
+  @override
+  String get moneyLoadMore => 'ಇನ್ನಷ್ಟು ತೋರಿಸಿ';
+
+  @override
+  String get moneyReverse => 'ಹಿಂತಿರುಗಿಸಿ';
+
+  @override
+  String get moneyReverseTitle => 'ಈ ಪಾವತಿಯನ್ನು ಹಿಂತಿರುಗಿಸಬೇಕೇ?';
+
+  @override
+  String get moneyReverseHint => 'ಗ್ರಾಹಕರಿಗೆ ರೂಪಾಯಿ ಹಿಂತಿರುಗುತ್ತದೆ.';
+
+  @override
+  String get moneyReverseReason => 'ಕಾರಣ';
+
+  @override
+  String get moneyReversed => 'ಪಾವತಿ ಹಿಂತಿರುಗಿಸಲಾಗಿದೆ';
+
+  @override
+  String get moneyMaxGive => 'ಒಮ್ಮೆಗೆ ಗರಿಷ್ಠ ನೀಡಿಕೆ';
+
+  @override
+  String get moneyMaxGiveHint => 'ಮಿತಿ ಬೇಡವಾದರೆ ಖಾಲಿ ಬಿಡಿ.';
+
+  @override
+  String get moneyNoLimit => 'ಮಿತಿ ಇಲ್ಲ';
+
+  @override
+  String get moneySaved => 'ಉಳಿಸಲಾಗಿದೆ';
+
+  @override
+  String get moneyLast30 => 'ಕಳೆದ 30 ದಿನ';
+
+  @override
+  String get customerLoginTitle => 'ನಿಮ್ಮ PharmaCash';
+
+  @override
+  String get customerLoginSubtitle =>
+      'ನಿಮ್ಮ ರೂಪಾಯಿಗಳನ್ನು ನೋಡಲು ಮತ್ತು ಕೌಂಟರ್‌ನಲ್ಲಿ ಪಾವತಿಸಲು ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯಿಂದ ಸೈನ್ ಇನ್ ಮಾಡಿ.';
+
+  @override
+  String get customerSendCode => 'WhatsApp ನಲ್ಲಿ ಕೋಡ್ ಕಳುಹಿಸಿ';
+
+  @override
+  String get customerCodeLabel => '6 ಅಂಕೆಗಳ ಕೋಡ್';
+
+  @override
+  String customerCodeSent(String phone) {
+    return '$phone ಗೆ WhatsApp ನಲ್ಲಿ ಕೋಡ್ ಕಳುಹಿಸಿದ್ದೇವೆ.';
+  }
+
+  @override
+  String customerResendIn(String seconds) {
+    return '$seconds ಸೆಕೆಂಡ್‌ನಲ್ಲಿ ಮತ್ತೆ ಕಳುಹಿಸಿ';
+  }
+
+  @override
+  String get customerResend => 'ಮತ್ತೆ ಕಳುಹಿಸಿ';
+
+  @override
+  String get customerVerify => 'ಸೈನ್ ಇನ್';
+
+  @override
+  String get customerChangeNumber => 'ಸಂಖ್ಯೆ ಬದಲಿಸಿ';
+
+  @override
+  String get customerHaveCode => 'ಔಷಧಾಲಯದಿಂದ ಕೋಡ್ ಇದೆ';
+
+  @override
+  String get customerActivateTitle => 'ನಿಮ್ಮ ಕೋಡ್‌ನಿಂದ ಸಿದ್ಧಪಡಿಸಿ';
+
+  @override
+  String get customerActivationCode => 'ಔಷಧಾಲಯದಿಂದ ಬಂದ ಕೋಡ್';
+
+  @override
+  String get customerChoosePin => '4 ಅಂಕೆಗಳ PIN ಆರಿಸಿ';
+
+  @override
+  String get customerConfirmPin => 'PIN ಮತ್ತೊಮ್ಮೆ ಬರೆಯಿರಿ';
+
+  @override
+  String get customerPinMismatch => 'PIN ಗಳು ಹೊಂದುತ್ತಿಲ್ಲ.';
+
+  @override
+  String get customerActivate => 'ವಾಲೆಟ್ ಸಿದ್ಧಪಡಿಸಿ';
+
+  @override
+  String get customerPinLogin => 'PIN ನಿಂದ ಸೈನ್ ಇನ್';
+
+  @override
+  String get customerPin => 'PIN';
+
+  @override
+  String get customerReadyToUse => 'ಬಳಸಲು ಸಿದ್ಧ';
+
+  @override
+  String get customerWalletEmptyTitle => 'ಇನ್ನೂ PharmaCash ಇಲ್ಲ';
+
+  @override
+  String get customerWalletEmptyHint =>
+      'ಮುಂದಿನ ಭೇಟಿಗೆ ರೂಪಾಯಿ ಗಳಿಸಲು ನಮ್ಮ ಔಷಧಾಲಯಗಳಲ್ಲಿ ಖರೀದಿಸಿ.';
+
+  @override
+  String customerArrives(String amount, String when) {
+    return '$amount $when ಬರುತ್ತದೆ';
+  }
+
+  @override
+  String customerArrivesIn(String time) {
+    return '$time ರಲ್ಲಿ';
+  }
+
+  @override
+  String customerExpiringNote(String amount, String date) {
+    return '$amount $date ರಂದು ಅವಧಿ ಮುಗಿಯುತ್ತದೆ. ಶೀಘ್ರ ಬಳಸಿ.';
+  }
+
+  @override
+  String get customerPayCta => 'ಕೌಂಟರ್‌ನಲ್ಲಿ ಪಾವತಿಸಿ';
+
+  @override
+  String get customerRupees => 'ನಿಮ್ಮ ರೂಪಾಯಿಗಳು';
+
+  @override
+  String customerLotFrom(String branch) {
+    return '$branch ನಿಂದ';
+  }
+
+  @override
+  String customerLotExpires(String date) {
+    return '$date ರಂದು ಅವಧಿ ಮುಗಿಯುತ್ತದೆ';
+  }
+
+  @override
+  String customerLotArrives(String when) {
+    return '$when ರಿಂದ ಬಳಸಬಹುದು';
+  }
+
+  @override
+  String get customerActivity => 'ಚಟುವಟಿಕೆ';
+
+  @override
+  String get activityReceived => 'ಬಂದಿದೆ';
+
+  @override
+  String get activitySpent => 'ಪಾವತಿಸಲಾಗಿದೆ';
+
+  @override
+  String get activityCancelled => 'ರದ್ದಾಗಿದೆ';
+
+  @override
+  String get activityRefunded => 'ಹಿಂತಿರುಗಿಸಲಾಗಿದೆ';
+
+  @override
+  String get customerPayTitle => 'ಇದನ್ನು ಕೌಂಟರ್‌ನಲ್ಲಿ ತೋರಿಸಿ';
+
+  @override
+  String get customerPayHint =>
+      'ಪಾವತಿ ಸ್ವೀಕರಿಸಲು ಔಷಧಿಕಾರರು ಇದನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡುತ್ತಾರೆ.';
+
+  @override
+  String customerPayRefreshing(String seconds) {
+    return '$seconds ಸೆಕೆಂಡ್‌ನಲ್ಲಿ ಹೊಸ ಕೋಡ್';
+  }
+
+  @override
+  String customerPayAvailable(String amount) {
+    return '$amount ಬಳಸಲು ಸಿದ್ಧ';
+  }
+
+  @override
+  String get customerMeCard => 'ವಾಲೆಟ್ ಕಾರ್ಡ್';
+
+  @override
+  String get customerNameField => 'ನಿಮ್ಮ ಹೆಸರು';
+
+  @override
+  String get customerAddName => 'ನಿಮ್ಮ ಹೆಸರು ಸೇರಿಸಿ';
+
+  @override
+  String get customerChangePin => 'PIN ಬದಲಿಸಿ';
+
+  @override
+  String get customerCurrentPin => 'ಈಗಿನ PIN';
+
+  @override
+  String get customerNewPin => 'ಹೊಸ PIN';
+
+  @override
+  String get customerPinChanged => 'PIN ಬದಲಾಗಿದೆ';
+
+  @override
+  String get customerSignOut => 'ಸೈನ್ ಔಟ್';
+
+  @override
+  String timeTodayAt(String time) {
+    return 'ಇಂದು $time ಕ್ಕೆ';
+  }
+
+  @override
+  String timeTomorrowAt(String time) {
+    return 'ನಾಳೆ $time ಕ್ಕೆ';
+  }
+
+  @override
+  String get errorsInsufficientFloat =>
+      'ನೀಡಲು ಸಾಕಷ್ಟು PharmaCash ಇಲ್ಲ. ಮಾಲೀಕರಿಂದ ತುಂಬಿಸಿಕೊಳ್ಳಿ.';
+
+  @override
+  String get errorsAmountTooLarge => 'ಒಮ್ಮೆಗೆ ನೀಡಬಹುದಾದ ಗರಿಷ್ಠಕ್ಕಿಂತ ಹೆಚ್ಚು.';
+
+  @override
+  String get errorsCannotGiveToSelf =>
+      'ನಿಮ್ಮದೇ ಸಂಖ್ಯೆಗೆ PharmaCash ನೀಡುವಂತಿಲ್ಲ.';
+
+  @override
+  String get errorsInsufficientBalance =>
+      'ಗ್ರಾಹಕರ ಬಳಿ ಅಷ್ಟು PharmaCash ಬಳಸಲು ಸಿದ್ಧವಿಲ್ಲ.';
+
+  @override
+  String get errorsQrInvalid => 'ಇದು PharmaCash ಪಾವತಿ ಕೋಡ್ ಅಲ್ಲ.';
+
+  @override
+  String get errorsQrExpired =>
+      'ಈ ಕೋಡ್ ಅವಧಿ ಮುಗಿದಿದೆ. ಹೊಸದನ್ನು ತೋರಿಸಲು ಗ್ರಾಹಕರಿಗೆ ಹೇಳಿ.';
+
+  @override
+  String get errorsQrUsed => 'ಈ ಕೋಡ್ ಈಗಾಗಲೇ ಬಳಕೆಯಾಗಿದೆ. ಹೊಸದನ್ನು ಕೇಳಿ.';
+
+  @override
+  String get errorsOtpInvalid => 'ಆ ಕೋಡ್ ಸರಿಯಿಲ್ಲ.';
+
+  @override
+  String get errorsOtpExpired => 'ಈ ಕೋಡ್ ಅವಧಿ ಮುಗಿದಿದೆ. ಮತ್ತೆ ಆರಂಭಿಸಿ.';
+
+  @override
+  String get errorsOtpTooManyAttempts =>
+      'ಹಲವು ತಪ್ಪು ಪ್ರಯತ್ನಗಳು. ಮತ್ತೆ ಆರಂಭಿಸಿ.';
+
+  @override
+  String get errorsOtpRateLimited =>
+      'ಹಲವು ಕೋಡ್‌ಗಳು. ಸ್ವಲ್ಪ ಕಾಯ್ದು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.';
+
+  @override
+  String get errorsOtpSendFailed =>
+      'WhatsApp ಕೋಡ್ ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.';
+
+  @override
+  String get errorsPinInvalid => 'ಆ PIN ಸರಿಯಿಲ್ಲ.';
+
+  @override
+  String get errorsPinLocked => 'ಹಲವು ತಪ್ಪು PIN ಗಳು. ನಂತರ ಪ್ರಯತ್ನಿಸಿ.';
+
+  @override
+  String get errorsPinNotSet => 'ಈ ಗ್ರಾಹಕರು ಇನ್ನೂ ವಾಲೆಟ್ PIN ಹೊಂದಿಸಿಲ್ಲ.';
+
+  @override
+  String get errorsCustomerNotFound =>
+      'ಈ ಸಂಖ್ಯೆಗೆ ಇನ್ನೂ PharmaCash ವಾಲೆಟ್ ಇಲ್ಲ.';
+
+  @override
+  String get errorsChannelDisabled => 'ಈ ಸೈನ್ ಇನ್ ವಿಧಾನವನ್ನು ನಿಲ್ಲಿಸಲಾಗಿದೆ.';
+
+  @override
+  String get errorsCreditNotCancellable =>
+      'ಗ್ರಾಹಕರು ಈಗಾಗಲೇ ಈ ರೂಪಾಯಿ ಬಳಸಬಹುದು, ಆದ್ದರಿಂದ ರದ್ದುಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.';
+
+  @override
+  String get errorsCreditAlreadyCancelled => 'ಇದನ್ನು ಈಗಾಗಲೇ ರದ್ದುಮಾಡಲಾಗಿದೆ.';
+
+  @override
+  String get errorsRedemptionAlreadyReversed =>
+      'ಈ ಪಾವತಿಯನ್ನು ಈಗಾಗಲೇ ಹಿಂತಿರುಗಿಸಲಾಗಿದೆ.';
+
+  @override
+  String get errorsDuplicateRequest =>
+      'ಇದನ್ನು ಈಗಾಗಲೇ ಕಳುಹಿಸಲಾಗಿದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.';
+
+  @override
+  String get errorsActivationInvalid => 'ಆ ಸಕ್ರಿಯಗೊಳಿಸುವ ಕೋಡ್ ಸರಿಯಿಲ್ಲ.';
+
+  @override
+  String get errorsActivationExpired =>
+      'ಈ ಕೋಡ್ ಅವಧಿ ಮುಗಿದಿದೆ. ಹೊಸದಕ್ಕಾಗಿ ಔಷಧಾಲಯದಲ್ಲಿ ಕೇಳಿ.';
+
+  @override
+  String get errorsWeakPin => 'ಊಹಿಸಲು ಕಷ್ಟವಾದ PIN ಆರಿಸಿ.';
+
+  @override
+  String get customerPinLoginFailed => 'ಆ ಸಂಖ್ಯೆ ಮತ್ತು PIN ಹೊಂದುತ್ತಿಲ್ಲ.';
+
+  @override
+  String get validationPin => '4 ಅಂಕೆಗಳನ್ನು ನಮೂದಿಸಿ.';
+
+  @override
+  String get validationAmount => 'ಮೊತ್ತ ನಮೂದಿಸಿ.';
+
+  @override
+  String get validationOtp => '6 ಅಂಕೆಗಳ ಕೋಡ್ ನಮೂದಿಸಿ.';
+
+  @override
+  String get validationActivationCode => '8 ಅಕ್ಷರಗಳ ಕೋಡ್ ನಮೂದಿಸಿ.';
 }

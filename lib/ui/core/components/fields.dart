@@ -19,6 +19,7 @@ class AppTextField extends StatelessWidget {
     this.autofocus = false,
     this.enabled = true,
     this.mono = false,
+    this.obscureText = false,
     this.maxLength,
     this.inputFormatters,
     this.onChanged,
@@ -37,6 +38,9 @@ class AppTextField extends StatelessWidget {
   final bool autofocus;
   final bool enabled;
   final bool mono;
+
+  /// Hide what is typed (PINs).
+  final bool obscureText;
   final int? maxLength;
   final List<TextInputFormatter>? inputFormatters;
   final ValueChanged<String>? onChanged;
@@ -56,6 +60,7 @@ class AppTextField extends StatelessWidget {
           textInputAction: textInputAction,
           textCapitalization: textCapitalization,
           autofillHints: autofillHints,
+          obscureText: obscureText,
           inputFormatters: <TextInputFormatter>[
             if (maxLength != null) LengthLimitingTextInputFormatter(maxLength),
             ...?inputFormatters,

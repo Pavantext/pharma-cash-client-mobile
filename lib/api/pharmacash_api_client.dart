@@ -5,7 +5,9 @@ import 'package:pharmacash_mobile/api/auth/auth_api.dart';
 import 'package:pharmacash_mobile/api/auth/token_refresher.dart';
 import 'package:pharmacash_mobile/api/auth/token_store.dart';
 import 'package:pharmacash_mobile/api/branches/branches_api.dart';
+import 'package:pharmacash_mobile/api/counter/counter_api.dart';
 import 'package:pharmacash_mobile/api/interceptors/auth_interceptor.dart';
+import 'package:pharmacash_mobile/api/money/money_api.dart';
 import 'package:pharmacash_mobile/api/users/users_api.dart';
 import 'package:pharmacash_mobile/models/session_context.dart';
 
@@ -34,13 +36,15 @@ class PharmaCashApiClient {
     auth = AuthApi(dio: dio);
     users = UsersApi(dio: dio);
     branches = BranchesApi(dio: dio);
-    refresher = TokenRefresher(_refreshTokens);
+    money = MoneyApi(dio: dio);
+    counter = CounterApi(dio: dio);
+    refresher = TokenRefresher<TokenResponse>(_refreshTokens);
 
     dio.interceptors.add(
       AuthInterceptor(
         dio: dio,
         tokens: tokens,
-        refresher: refresher,
+        refresh: refresher.refresh,
         onSessionEnded: _handleSessionEnded,
       ),
     );
@@ -50,7 +54,9 @@ class PharmaCashApiClient {
   late final AuthApi auth;
   late final UsersApi users;
   late final BranchesApi branches;
-  late final TokenRefresher refresher;
+  late final MoneyApi money;
+  late final CounterApi counter;
+  late final TokenRefresher<TokenResponse> refresher;
   final SessionTokens tokens;
 
   /// Called with every new token pair (login, Google, refresh).

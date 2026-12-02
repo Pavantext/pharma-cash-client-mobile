@@ -83,3 +83,24 @@ String? emptyToNull(String value) {
   final String trimmed = value.trim();
   return trimmed.isEmpty ? null : trimmed;
 }
+
+final RegExp _fourDigits = RegExp(r'^\d{4}$');
+final RegExp _activationCode = RegExp(r'^[2-9A-HJKMNP-Z]{8}$');
+
+/// Wallet PIN: exactly 4 digits, not all the same, not a straight run
+/// (same rule as the server's weak_pin check).
+String? validatePin(String value) {
+  if (!_fourDigits.hasMatch(value)) return 'pin';
+  if (value.split('').toSet().length == 1) return 'weakPin';
+  if ('0123456789'.contains(value) || '9876543210'.contains(value)) {
+    return 'weakPin';
+  }
+  return null;
+}
+
+/// `abcd-2345`, `ABCD2345` → `ABCD-2345`; null if it can't be a code.
+String? normalizeActivationCode(String raw) {
+  final String compact = raw.toUpperCase().replaceAll(RegExp('[^0-9A-Z]'), '');
+  if (!_activationCode.hasMatch(compact)) return null;
+  return '${compact.substring(0, 4)}-${compact.substring(4)}';
+}

@@ -54,4 +54,39 @@ abstract final class Endpoints {
 
   static const String branches = '/branches';
   static String branch(String id) => '/branches/${Uri.encodeComponent(id)}';
+
+  // --- PharmaCash rupees (staff) -------------------------------------------
+  static const String myWallet = '/wallet/me';
+  static const String program = '/program';
+  static const String staffWallets = '/staff-wallets';
+  static String issue(String userId) =>
+      '/staff-wallets/${Uri.encodeComponent(userId)}/issue';
+  static String recall(String userId) =>
+      '/staff-wallets/${Uri.encodeComponent(userId)}/recall';
+  static const String ledger = '/ledger';
+  static const String reportSummary = '/reports/summary';
+
+  static const String customerLookup = '/customers/lookup';
+  static const String activationCode = '/customers/activation-code';
+  static const String credits = '/credits';
+  static String cancelCredit(String id) =>
+      '/credits/${Uri.encodeComponent(id)}/cancel';
+  static const String qrLookup = '/redemptions/qr/lookup';
+  static const String redeemQr = '/redemptions/qr';
+  static const String phoneStart = '/redemptions/phone/start';
+  static const String phoneConfirm = '/redemptions/phone/confirm';
+  static String reverseRedemption(String id) =>
+      '/redemptions/${Uri.encodeComponent(id)}/reverse';
+
+  // --- Customer app --------------------------------------------------------
+  static const String customerAuthConfig = '/customer-auth/config';
+  static const String customerOtpRequest = '/customer-auth/otp/request';
+  static const String customerOtpVerify = '/customer-auth/otp/verify';
+  static const String customerActivate = '/customer-auth/activate';
+  static const String customerPinLogin = '/customer-auth/pin-login';
+  static const String customerRefresh = '/customer-auth/refresh';
+  static const String customerLogout = '/customer-auth/logout';
+  static const String customerMe = '/customer/me';
+  static const String customerQrToken = '/customer/qr-token';
+  static const String customerPin = '/customer/pin';
 }

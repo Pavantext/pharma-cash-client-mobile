@@ -18,7 +18,7 @@ abstract final class AppDates {
   static String shortMonth(DateTime date, String locale) =>
       DateFormat.MMM(locale).format(date);
 
-  /// "30 Nov 2026, 2:15 pm"
+  /// "30 Nov 2026, 2:15 pm" (day first, as dates are written in India).
   static String dateTime(DateTime date, String locale) =>
-      DateFormat.yMMMd(locale).add_jm().format(date);
+      DateFormat('d MMM y,', locale).add_jm().format(date);
 }

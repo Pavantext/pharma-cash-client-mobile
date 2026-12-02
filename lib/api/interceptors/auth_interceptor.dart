@@ -1,6 +1,5 @@
 import 'package:dio/dio.dart';
 import 'package:pharmacash_mobile/api/api_config.dart';
-import 'package:pharmacash_mobile/api/auth/token_refresher.dart';
 import 'package:pharmacash_mobile/api/auth/token_store.dart';
 
 /// Adds the bearer token, and on an expired access token refreshes once
@@ -10,7 +9,7 @@ class AuthInterceptor extends Interceptor {
   AuthInterceptor({
     required this._dio,
     required this._tokens,
-    required this._refresher,
+    required this._refresh,
     required this._onSessionEnded,
   });
 
@@ -22,7 +21,9 @@ class AuthInterceptor extends Interceptor {
 
   final Dio _dio;
   final SessionTokens _tokens;
-  final TokenRefresher _refresher;
+
+  /// Single-flight refresh (a [TokenRefresher]) that stores the new tokens.
+  final Future<void> Function() _refresh;
   final void Function() _onSessionEnded;
 
   @override
@@ -59,7 +60,7 @@ class AuthInterceptor extends Interceptor {
     // just replay it with the new token instead of refreshing again.
     if (current == null || sent == 'Bearer $current') {
       try {
-        await _refresher.refresh();
+        await _refresh();
       } on Exception {
         _onSessionEnded();
         return handler.next(err);

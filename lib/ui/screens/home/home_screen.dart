@@ -7,7 +7,11 @@ import 'package:pharmacash_mobile/api/api_exception.dart';
 import 'package:pharmacash_mobile/api/pharmacash_api_client.dart';
 import 'package:pharmacash_mobile/app/auth/session_controller.dart';
 import 'package:pharmacash_mobile/app/data/app_session.dart';
+import 'package:pharmacash_mobile/bloc/counter_wallet/counter_wallet_cubit.dart';
+import 'package:pharmacash_mobile/bloc/money/money_cubit.dart';
 import 'package:pharmacash_mobile/bloc/owner_overview/owner_overview_cubit.dart';
+import 'package:pharmacash_mobile/data/counter_repository.dart';
+import 'package:pharmacash_mobile/data/money_repository.dart';
 import 'package:pharmacash_mobile/l10n/generated/app_localizations.dart';
 import 'package:pharmacash_mobile/models/session_context.dart';
 import 'package:pharmacash_mobile/routing/app_routes.dart';
@@ -15,25 +19,50 @@ import 'package:pharmacash_mobile/ui/core/components/components.dart';
 import 'package:pharmacash_mobile/ui/core/design_system/design_system.dart';
 import 'package:pharmacash_mobile/ui/core/language/l10n.dart';
 import 'package:pharmacash_mobile/ui/core/scaffold/page_scaffolds.dart';
+import 'package:pharmacash_mobile/ui/screens/home/counter_section.dart';
 import 'package:pharmacash_mobile/ui/screens/home/on_duty_section.dart';
 import 'package:pharmacash_mobile/ui/screens/home/owner_sections.dart';
 import 'package:pharmacash_mobile/utils/people.dart';
+import 'package:provider/single_child_widget.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return BlocProvider<OwnerOverviewCubit>(
-      create: (BuildContext context) {
-        final OwnerOverviewCubit cubit = OwnerOverviewCubit(
-          api: context.read<PharmaCashApiClient>(),
-        );
-        final bool isAdmin =
-            context.read<AppSession>().context?.user.isAdmin ?? false;
-        if (isAdmin) unawaited(cubit.load());
-        return cubit;
-      },
+    return MultiBlocProvider(
+      providers: <SingleChildWidget>[
+        BlocProvider<OwnerOverviewCubit>(
+          create: (BuildContext context) {
+            final OwnerOverviewCubit cubit = OwnerOverviewCubit(
+              api: context.read<PharmaCashApiClient>(),
+            );
+            final bool isAdmin =
+                context.read<AppSession>().context?.user.isAdmin ?? false;
+            if (isAdmin) unawaited(cubit.load());
+            return cubit;
+          },
+        ),
+        BlocProvider<CounterWalletCubit>(
+          create: (BuildContext context) {
+            final CounterWalletCubit cubit = CounterWalletCubit(
+              repository: context.read<CounterRepository>(),
+            );
+            unawaited(cubit.load());
+            return cubit;
+          },
+        ),
+        // Lazy: only created when the owner's money summary is on screen.
+        BlocProvider<MoneyCubit>(
+          create: (BuildContext context) {
+            final MoneyCubit cubit = MoneyCubit(
+              repository: context.read<MoneyRepository>(),
+            );
+            unawaited(cubit.loadSummary());
+            return cubit;
+          },
+        ),
+      ],
       child: const _HomeView(),
     );
   }
@@ -44,14 +73,20 @@ class _HomeView extends StatelessWidget {
 
   Future<void> _refresh(BuildContext context) async {
     final OwnerOverviewCubit overview = context.read<OwnerOverviewCubit>();
+    final CounterWalletCubit wallet = context.read<CounterWalletCubit>();
     final bool isAdmin =
         context.read<AppSession>().context?.user.isAdmin ?? false;
+    final MoneyCubit? money = isAdmin ? context.read<MoneyCubit>() : null;
     try {
       await context.read<SessionController>().reload();
     } on ApiException {
       // The cards below show their own errors; keep the page usable.
     }
-    if (isAdmin) await overview.load();
+    await Future.wait<void>(<Future<void>>[
+      wallet.load(),
+      if (isAdmin) overview.load(),
+      if (money != null) money.loadSummary(),
+    ]);
   }
 
   @override
@@ -118,8 +153,11 @@ class _HomeView extends StatelessWidget {
             const SizedBox(height: AppSpacing.xl),
             SlideIn(child: OnDutySection(session: current)),
             const SizedBox(height: AppSpacing.md),
-            const SlideIn(index: 1, child: CounterPlaceholder()),
+            SlideIn(index: 1, child: CounterSection(session: current)),
             if (current.user.isAdmin) ...<Widget>[
+              const SizedBox(height: AppSpacing.xl),
+              SectionLabel(l.moneyTitle),
+              const SlideIn(index: 2, child: HomeMoneySummary()),
               const SizedBox(height: AppSpacing.xl),
               SectionLabel(l.homeSetupTitle),
               SlideIn(index: 2, child: OwnerSetupSection(me: current.user)),

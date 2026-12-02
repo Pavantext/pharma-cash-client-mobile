@@ -5,6 +5,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:pharmacash_mobile/app/auth/session_controller.dart';
+import 'package:pharmacash_mobile/app/data/app_mode.dart';
 import 'package:pharmacash_mobile/app/data/app_session.dart';
 import 'package:pharmacash_mobile/l10n/generated/app_localizations.dart';
 import 'package:pharmacash_mobile/models/branch.dart';
@@ -15,6 +16,7 @@ import 'package:pharmacash_mobile/ui/core/components/components.dart';
 import 'package:pharmacash_mobile/ui/core/design_system/design_system.dart';
 import 'package:pharmacash_mobile/ui/core/language/l10n.dart';
 import 'package:pharmacash_mobile/ui/core/scaffold/page_scaffolds.dart';
+import 'package:pharmacash_mobile/ui/screens/welcome/enter_mode.dart';
 import 'package:pharmacash_mobile/utils/phone.dart';
 
 /// The employee's own card, language, password and sign-out.
@@ -77,6 +79,18 @@ class _MeScreenState extends State<MeScreen> {
             const SizedBox(height: AppSpacing.xl),
             SectionLabel(l.mePreferences),
             const LanguageSwitch(),
+            const SizedBox(height: AppSpacing.sm),
+            Slip(
+              padding: EdgeInsets.zero,
+              child: ActionRow(
+                icon: Icons.account_balance_wallet_outlined,
+                title: l.switchToCustomer,
+                subtitle: l.welcomeCustomerHint,
+                onTap: _signingOut
+                    ? null
+                    : () => unawaited(enterMode(context, AppMode.customer)),
+              ),
+            ),
             const SizedBox(height: AppSpacing.xl),
             SectionLabel(l.meSecurity),
             Slip(

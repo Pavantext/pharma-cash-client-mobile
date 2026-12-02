@@ -1305,6 +1305,1152 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'PharmaCash needs the internet to sign in and save changes. It\'ll work again as soon as you\'re back online.'**
   String get offlineBody;
+
+  /// No description provided for @welcomeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Who\'s using PharmaCash?'**
+  String get welcomeTitle;
+
+  /// No description provided for @welcomeSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose once — you can switch later.'**
+  String get welcomeSubtitle;
+
+  /// No description provided for @welcomeCustomerTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'I\'m a customer'**
+  String get welcomeCustomerTitle;
+
+  /// No description provided for @welcomeCustomerHint.
+  ///
+  /// In en, this message translates to:
+  /// **'See your PharmaCash and pay at the counter.'**
+  String get welcomeCustomerHint;
+
+  /// No description provided for @welcomeStaffTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'I work at the pharmacy'**
+  String get welcomeStaffTitle;
+
+  /// No description provided for @welcomeStaffHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in to the counter.'**
+  String get welcomeStaffHint;
+
+  /// No description provided for @switchToCustomer.
+  ///
+  /// In en, this message translates to:
+  /// **'Use as a customer'**
+  String get switchToCustomer;
+
+  /// No description provided for @switchToStaff.
+  ///
+  /// In en, this message translates to:
+  /// **'Pharmacy staff sign-in'**
+  String get switchToStaff;
+
+  /// No description provided for @navMoney.
+  ///
+  /// In en, this message translates to:
+  /// **'Money'**
+  String get navMoney;
+
+  /// No description provided for @navWallet.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet'**
+  String get navWallet;
+
+  /// No description provided for @navPay.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay'**
+  String get navPay;
+
+  /// No description provided for @counterGive.
+  ///
+  /// In en, this message translates to:
+  /// **'Give rupees'**
+  String get counterGive;
+
+  /// No description provided for @counterGiveHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Reward a customer\'s purchase'**
+  String get counterGiveHint;
+
+  /// No description provided for @counterTake.
+  ///
+  /// In en, this message translates to:
+  /// **'Take payment'**
+  String get counterTake;
+
+  /// No description provided for @counterTakeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer pays with PharmaCash'**
+  String get counterTakeHint;
+
+  /// No description provided for @counterBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Your balance {amount}'**
+  String counterBalance(String amount);
+
+  /// No description provided for @counterNeedsBranch.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose the branch you\'re working at first.'**
+  String get counterNeedsBranch;
+
+  /// No description provided for @customerReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready to use'**
+  String get customerReady;
+
+  /// No description provided for @customerArriving.
+  ///
+  /// In en, this message translates to:
+  /// **'Arriving'**
+  String get customerArriving;
+
+  /// No description provided for @customerExpiringSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} expires soon'**
+  String customerExpiringSoon(String amount);
+
+  /// No description provided for @customerNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New customer'**
+  String get customerNew;
+
+  /// No description provided for @customerNewHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Their wallet is created with this first give.'**
+  String get customerNewHint;
+
+  /// No description provided for @customerNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer\'s name'**
+  String get customerNameLabel;
+
+  /// No description provided for @customerPhoneLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer\'s mobile number'**
+  String get customerPhoneLabel;
+
+  /// No description provided for @counterFind.
+  ///
+  /// In en, this message translates to:
+  /// **'Find customer'**
+  String get counterFind;
+
+  /// No description provided for @amountLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount'**
+  String get amountLabel;
+
+  /// No description provided for @amountOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other amount'**
+  String get amountOther;
+
+  /// No description provided for @amountYourBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Your balance {amount}'**
+  String amountYourBalance(String amount);
+
+  /// No description provided for @amountMaxPerGive.
+  ///
+  /// In en, this message translates to:
+  /// **'Most per give {amount}'**
+  String amountMaxPerGive(String amount);
+
+  /// No description provided for @giveTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Give PharmaCash'**
+  String get giveTitle;
+
+  /// No description provided for @giveSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Give {amount}'**
+  String giveSubmit(String amount);
+
+  /// No description provided for @giveDoneTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} given'**
+  String giveDoneTitle(String amount);
+
+  /// No description provided for @giveDoneUsable.
+  ///
+  /// In en, this message translates to:
+  /// **'Usable from {when}'**
+  String giveDoneUsable(String when);
+
+  /// No description provided for @giveDoneExpires.
+  ///
+  /// In en, this message translates to:
+  /// **'Expires {date}'**
+  String giveDoneExpires(String date);
+
+  /// No description provided for @giveUndo.
+  ///
+  /// In en, this message translates to:
+  /// **'Undo'**
+  String get giveUndo;
+
+  /// No description provided for @giveUndoConfirmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Undo this give?'**
+  String get giveUndoConfirmTitle;
+
+  /// No description provided for @giveUndoConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The {amount} goes back to your balance. The customer won\'t get it.'**
+  String giveUndoConfirmBody(String amount);
+
+  /// No description provided for @giveUndone.
+  ///
+  /// In en, this message translates to:
+  /// **'Undone. {amount} is back in your balance.'**
+  String giveUndone(String amount);
+
+  /// No description provided for @giveAppCode.
+  ///
+  /// In en, this message translates to:
+  /// **'App code for the customer'**
+  String get giveAppCode;
+
+  /// No description provided for @giveAppCodeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'They use it once to set up the PharmaCash app.'**
+  String get giveAppCodeHint;
+
+  /// No description provided for @giveAppCodeValid.
+  ///
+  /// In en, this message translates to:
+  /// **'Valid until {when}'**
+  String giveAppCodeValid(String when);
+
+  /// No description provided for @giveAppCodeMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Your PharmaCash code: {code}\nOpen the PharmaCash app, choose \"I have a code from the pharmacy\" and enter your mobile number with this code.'**
+  String giveAppCodeMessage(String code);
+
+  /// No description provided for @giveAnother.
+  ///
+  /// In en, this message translates to:
+  /// **'Give another'**
+  String get giveAnother;
+
+  /// No description provided for @stampGiven.
+  ///
+  /// In en, this message translates to:
+  /// **'GIVEN'**
+  String get stampGiven;
+
+  /// No description provided for @stampPaid.
+  ///
+  /// In en, this message translates to:
+  /// **'PAID'**
+  String get stampPaid;
+
+  /// No description provided for @collectTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Take payment'**
+  String get collectTitle;
+
+  /// No description provided for @collectScan.
+  ///
+  /// In en, this message translates to:
+  /// **'Scan QR'**
+  String get collectScan;
+
+  /// No description provided for @collectPhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone number'**
+  String get collectPhone;
+
+  /// No description provided for @collectScanHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Point the camera at the customer\'s PharmaCash QR.'**
+  String get collectScanHint;
+
+  /// No description provided for @collectCameraDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera access is off. Allow it in Settings, or use the phone number.'**
+  String get collectCameraDenied;
+
+  /// No description provided for @collectCameraUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'No camera available here. Use the phone number instead.'**
+  String get collectCameraUnavailable;
+
+  /// No description provided for @collectUsePhone.
+  ///
+  /// In en, this message translates to:
+  /// **'Use phone number'**
+  String get collectUsePhone;
+
+  /// No description provided for @collectAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All {amount}'**
+  String collectAll(String amount);
+
+  /// No description provided for @collectSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Take {amount}'**
+  String collectSubmit(String amount);
+
+  /// No description provided for @collectSendCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Send code to customer'**
+  String get collectSendCode;
+
+  /// No description provided for @collectAskPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask for the customer\'s PIN'**
+  String get collectAskPin;
+
+  /// No description provided for @collectCodeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the customer\'s code'**
+  String get collectCodeTitle;
+
+  /// No description provided for @collectCodeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'We sent a 6-digit code to the customer on WhatsApp.'**
+  String get collectCodeHint;
+
+  /// No description provided for @collectCodeExpires.
+  ///
+  /// In en, this message translates to:
+  /// **'Code expires in {time}'**
+  String collectCodeExpires(String time);
+
+  /// No description provided for @collectPinTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer enters their PIN'**
+  String get collectPinTitle;
+
+  /// No description provided for @collectPinHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Hand the phone to the customer.'**
+  String get collectPinHint;
+
+  /// No description provided for @collectConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Confirm payment'**
+  String get collectConfirm;
+
+  /// No description provided for @collectDoneTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} paid'**
+  String collectDoneTitle(String amount);
+
+  /// No description provided for @collectDoneRemaining.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} left in their wallet'**
+  String collectDoneRemaining(String amount);
+
+  /// No description provided for @collectAnother.
+  ///
+  /// In en, this message translates to:
+  /// **'Take another payment'**
+  String get collectAnother;
+
+  /// No description provided for @walletTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your PharmaCash'**
+  String get walletTitle;
+
+  /// No description provided for @walletBalanceHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Rupees you can give to customers'**
+  String get walletBalanceHint;
+
+  /// No description provided for @walletRecent.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent'**
+  String get walletRecent;
+
+  /// No description provided for @walletEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing yet'**
+  String get walletEmpty;
+
+  /// No description provided for @walletEmptyHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Ask your owner to send you PharmaCash to give.'**
+  String get walletEmptyHint;
+
+  /// No description provided for @ledgerIssue.
+  ///
+  /// In en, this message translates to:
+  /// **'Received from owner'**
+  String get ledgerIssue;
+
+  /// No description provided for @ledgerRecall.
+  ///
+  /// In en, this message translates to:
+  /// **'Taken back by owner'**
+  String get ledgerRecall;
+
+  /// No description provided for @ledgerGive.
+  ///
+  /// In en, this message translates to:
+  /// **'Given to customer'**
+  String get ledgerGive;
+
+  /// No description provided for @ledgerGiveCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Give undone'**
+  String get ledgerGiveCancel;
+
+  /// No description provided for @ledgerRedeem.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer paid'**
+  String get ledgerRedeem;
+
+  /// No description provided for @ledgerRedeemReverse.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment reversed'**
+  String get ledgerRedeemReverse;
+
+  /// No description provided for @ledgerBy.
+  ///
+  /// In en, this message translates to:
+  /// **'by {name}'**
+  String ledgerBy(String name);
+
+  /// No description provided for @ledgerBalanceAfter.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance {amount}'**
+  String ledgerBalanceAfter(String amount);
+
+  /// No description provided for @moneyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Money'**
+  String get moneyTitle;
+
+  /// No description provided for @moneySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'PharmaCash across your pharmacies'**
+  String get moneySubtitle;
+
+  /// No description provided for @moneyDays7.
+  ///
+  /// In en, this message translates to:
+  /// **'7 days'**
+  String get moneyDays7;
+
+  /// No description provided for @moneyDays30.
+  ///
+  /// In en, this message translates to:
+  /// **'30 days'**
+  String get moneyDays30;
+
+  /// No description provided for @moneyDays90.
+  ///
+  /// In en, this message translates to:
+  /// **'90 days'**
+  String get moneyDays90;
+
+  /// No description provided for @moneyGiven.
+  ///
+  /// In en, this message translates to:
+  /// **'Given'**
+  String get moneyGiven;
+
+  /// No description provided for @moneyRedeemed.
+  ///
+  /// In en, this message translates to:
+  /// **'Spent by customers'**
+  String get moneyRedeemed;
+
+  /// No description provided for @moneyExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired'**
+  String get moneyExpired;
+
+  /// No description provided for @moneyIssued.
+  ///
+  /// In en, this message translates to:
+  /// **'Created'**
+  String get moneyIssued;
+
+  /// No description provided for @moneyStaffFloat.
+  ///
+  /// In en, this message translates to:
+  /// **'With staff'**
+  String get moneyStaffFloat;
+
+  /// No description provided for @moneyCustomerAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready with customers'**
+  String get moneyCustomerAvailable;
+
+  /// No description provided for @moneyCustomerPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Arriving'**
+  String get moneyCustomerPending;
+
+  /// No description provided for @moneyCustomers.
+  ///
+  /// In en, this message translates to:
+  /// **'Customers'**
+  String get moneyCustomers;
+
+  /// No description provided for @moneyNewCustomers.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} new'**
+  String moneyNewCustomers(String count);
+
+  /// No description provided for @moneyByBranch.
+  ///
+  /// In en, this message translates to:
+  /// **'By branch'**
+  String get moneyByBranch;
+
+  /// No description provided for @moneyStaff.
+  ///
+  /// In en, this message translates to:
+  /// **'Staff balances'**
+  String get moneyStaff;
+
+  /// No description provided for @moneySend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send rupees'**
+  String get moneySend;
+
+  /// No description provided for @moneyTakeBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Take back'**
+  String get moneyTakeBack;
+
+  /// No description provided for @moneySendTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Send rupees to {name}'**
+  String moneySendTitle(String name);
+
+  /// No description provided for @moneyTakeBackTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Take back from {name}'**
+  String moneyTakeBackTitle(String name);
+
+  /// No description provided for @moneyNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Note'**
+  String get moneyNote;
+
+  /// No description provided for @moneySent.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} sent to {name}'**
+  String moneySent(String amount, String name);
+
+  /// No description provided for @moneyTakenBack.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} taken back from {name}'**
+  String moneyTakenBack(String amount, String name);
+
+  /// No description provided for @moneyLedger.
+  ///
+  /// In en, this message translates to:
+  /// **'All movements'**
+  String get moneyLedger;
+
+  /// No description provided for @moneyFilterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get moneyFilterAll;
+
+  /// No description provided for @moneyLoadMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Load more'**
+  String get moneyLoadMore;
+
+  /// No description provided for @moneyReverse.
+  ///
+  /// In en, this message translates to:
+  /// **'Reverse'**
+  String get moneyReverse;
+
+  /// No description provided for @moneyReverseTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Reverse this payment?'**
+  String get moneyReverseTitle;
+
+  /// No description provided for @moneyReverseHint.
+  ///
+  /// In en, this message translates to:
+  /// **'The customer gets the rupees back.'**
+  String get moneyReverseHint;
+
+  /// No description provided for @moneyReverseReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Reason'**
+  String get moneyReverseReason;
+
+  /// No description provided for @moneyReversed.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment reversed'**
+  String get moneyReversed;
+
+  /// No description provided for @moneyMaxGive.
+  ///
+  /// In en, this message translates to:
+  /// **'Most per give'**
+  String get moneyMaxGive;
+
+  /// No description provided for @moneyMaxGiveHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Leave empty for no limit.'**
+  String get moneyMaxGiveHint;
+
+  /// No description provided for @moneyNoLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'No limit'**
+  String get moneyNoLimit;
+
+  /// No description provided for @moneySaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get moneySaved;
+
+  /// No description provided for @moneyLast30.
+  ///
+  /// In en, this message translates to:
+  /// **'Last 30 days'**
+  String get moneyLast30;
+
+  /// No description provided for @customerLoginTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your PharmaCash'**
+  String get customerLoginTitle;
+
+  /// No description provided for @customerLoginSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in with your mobile number to see your rupees and pay at the counter.'**
+  String get customerLoginSubtitle;
+
+  /// No description provided for @customerSendCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Send code on WhatsApp'**
+  String get customerSendCode;
+
+  /// No description provided for @customerCodeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'6-digit code'**
+  String get customerCodeLabel;
+
+  /// No description provided for @customerCodeSent.
+  ///
+  /// In en, this message translates to:
+  /// **'We sent a code to {phone} on WhatsApp.'**
+  String customerCodeSent(String phone);
+
+  /// No description provided for @customerResendIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Send again in {seconds}s'**
+  String customerResendIn(String seconds);
+
+  /// No description provided for @customerResend.
+  ///
+  /// In en, this message translates to:
+  /// **'Send again'**
+  String get customerResend;
+
+  /// No description provided for @customerVerify.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in'**
+  String get customerVerify;
+
+  /// No description provided for @customerChangeNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Change number'**
+  String get customerChangeNumber;
+
+  /// No description provided for @customerHaveCode.
+  ///
+  /// In en, this message translates to:
+  /// **'I have a code from the pharmacy'**
+  String get customerHaveCode;
+
+  /// No description provided for @customerActivateTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Set up with your code'**
+  String get customerActivateTitle;
+
+  /// No description provided for @customerActivationCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Code from the pharmacy'**
+  String get customerActivationCode;
+
+  /// No description provided for @customerChoosePin.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a 4-digit PIN'**
+  String get customerChoosePin;
+
+  /// No description provided for @customerConfirmPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Type the PIN again'**
+  String get customerConfirmPin;
+
+  /// No description provided for @customerPinMismatch.
+  ///
+  /// In en, this message translates to:
+  /// **'The PINs don\'t match.'**
+  String get customerPinMismatch;
+
+  /// No description provided for @customerActivate.
+  ///
+  /// In en, this message translates to:
+  /// **'Set up wallet'**
+  String get customerActivate;
+
+  /// No description provided for @customerPinLogin.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign in with PIN'**
+  String get customerPinLogin;
+
+  /// No description provided for @customerPin.
+  ///
+  /// In en, this message translates to:
+  /// **'PIN'**
+  String get customerPin;
+
+  /// No description provided for @customerReadyToUse.
+  ///
+  /// In en, this message translates to:
+  /// **'ready to use'**
+  String get customerReadyToUse;
+
+  /// No description provided for @customerWalletEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No PharmaCash yet'**
+  String get customerWalletEmptyTitle;
+
+  /// No description provided for @customerWalletEmptyHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Shop at our pharmacies to earn rupees for your next visit.'**
+  String get customerWalletEmptyHint;
+
+  /// No description provided for @customerArrives.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} arrives {when}'**
+  String customerArrives(String amount, String when);
+
+  /// No description provided for @customerArrivesIn.
+  ///
+  /// In en, this message translates to:
+  /// **'in {time}'**
+  String customerArrivesIn(String time);
+
+  /// No description provided for @customerExpiringNote.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} expires on {date}. Use it soon.'**
+  String customerExpiringNote(String amount, String date);
+
+  /// No description provided for @customerPayCta.
+  ///
+  /// In en, this message translates to:
+  /// **'Pay at the counter'**
+  String get customerPayCta;
+
+  /// No description provided for @customerRupees.
+  ///
+  /// In en, this message translates to:
+  /// **'Your rupees'**
+  String get customerRupees;
+
+  /// No description provided for @customerLotFrom.
+  ///
+  /// In en, this message translates to:
+  /// **'From {branch}'**
+  String customerLotFrom(String branch);
+
+  /// No description provided for @customerLotExpires.
+  ///
+  /// In en, this message translates to:
+  /// **'Expires {date}'**
+  String customerLotExpires(String date);
+
+  /// No description provided for @customerLotArrives.
+  ///
+  /// In en, this message translates to:
+  /// **'Usable from {when}'**
+  String customerLotArrives(String when);
+
+  /// No description provided for @customerActivity.
+  ///
+  /// In en, this message translates to:
+  /// **'Activity'**
+  String get customerActivity;
+
+  /// No description provided for @activityReceived.
+  ///
+  /// In en, this message translates to:
+  /// **'Received'**
+  String get activityReceived;
+
+  /// No description provided for @activitySpent.
+  ///
+  /// In en, this message translates to:
+  /// **'Paid'**
+  String get activitySpent;
+
+  /// No description provided for @activityCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get activityCancelled;
+
+  /// No description provided for @activityRefunded.
+  ///
+  /// In en, this message translates to:
+  /// **'Refunded'**
+  String get activityRefunded;
+
+  /// No description provided for @customerPayTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Show this at the counter'**
+  String get customerPayTitle;
+
+  /// No description provided for @customerPayHint.
+  ///
+  /// In en, this message translates to:
+  /// **'The pharmacist scans it to take your payment.'**
+  String get customerPayHint;
+
+  /// No description provided for @customerPayRefreshing.
+  ///
+  /// In en, this message translates to:
+  /// **'New code in {seconds}s'**
+  String customerPayRefreshing(String seconds);
+
+  /// No description provided for @customerPayAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} ready to use'**
+  String customerPayAvailable(String amount);
+
+  /// No description provided for @customerMeCard.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet card'**
+  String get customerMeCard;
+
+  /// No description provided for @customerNameField.
+  ///
+  /// In en, this message translates to:
+  /// **'Your name'**
+  String get customerNameField;
+
+  /// No description provided for @customerAddName.
+  ///
+  /// In en, this message translates to:
+  /// **'Add your name'**
+  String get customerAddName;
+
+  /// No description provided for @customerChangePin.
+  ///
+  /// In en, this message translates to:
+  /// **'Change PIN'**
+  String get customerChangePin;
+
+  /// No description provided for @customerCurrentPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Current PIN'**
+  String get customerCurrentPin;
+
+  /// No description provided for @customerNewPin.
+  ///
+  /// In en, this message translates to:
+  /// **'New PIN'**
+  String get customerNewPin;
+
+  /// No description provided for @customerPinChanged.
+  ///
+  /// In en, this message translates to:
+  /// **'PIN changed'**
+  String get customerPinChanged;
+
+  /// No description provided for @customerSignOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Sign out'**
+  String get customerSignOut;
+
+  /// No description provided for @timeTodayAt.
+  ///
+  /// In en, this message translates to:
+  /// **'today at {time}'**
+  String timeTodayAt(String time);
+
+  /// No description provided for @timeTomorrowAt.
+  ///
+  /// In en, this message translates to:
+  /// **'tomorrow at {time}'**
+  String timeTomorrowAt(String time);
+
+  /// No description provided for @errorsInsufficientFloat.
+  ///
+  /// In en, this message translates to:
+  /// **'You don\'t have enough PharmaCash to give. Ask your owner to top you up.'**
+  String get errorsInsufficientFloat;
+
+  /// No description provided for @errorsAmountTooLarge.
+  ///
+  /// In en, this message translates to:
+  /// **'That\'s more than the most you can give in one go.'**
+  String get errorsAmountTooLarge;
+
+  /// No description provided for @errorsCannotGiveToSelf.
+  ///
+  /// In en, this message translates to:
+  /// **'You can\'t give PharmaCash to your own number.'**
+  String get errorsCannotGiveToSelf;
+
+  /// No description provided for @errorsInsufficientBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'The customer doesn\'t have that much PharmaCash ready to use.'**
+  String get errorsInsufficientBalance;
+
+  /// No description provided for @errorsQrInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'This isn\'t a PharmaCash payment code.'**
+  String get errorsQrInvalid;
+
+  /// No description provided for @errorsQrExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'This code has expired. Ask the customer to show a fresh one.'**
+  String get errorsQrExpired;
+
+  /// No description provided for @errorsQrUsed.
+  ///
+  /// In en, this message translates to:
+  /// **'This code was already used. Ask for a fresh one.'**
+  String get errorsQrUsed;
+
+  /// No description provided for @errorsOtpInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'That code isn\'t right.'**
+  String get errorsOtpInvalid;
+
+  /// No description provided for @errorsOtpExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'This code has expired. Start again.'**
+  String get errorsOtpExpired;
+
+  /// No description provided for @errorsOtpTooManyAttempts.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many wrong tries. Start again.'**
+  String get errorsOtpTooManyAttempts;
+
+  /// No description provided for @errorsOtpRateLimited.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many codes. Please wait a little and try again.'**
+  String get errorsOtpRateLimited;
+
+  /// No description provided for @errorsOtpSendFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t send the WhatsApp code. Try again.'**
+  String get errorsOtpSendFailed;
+
+  /// No description provided for @errorsPinInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'That PIN isn\'t right.'**
+  String get errorsPinInvalid;
+
+  /// No description provided for @errorsPinLocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Too many wrong PINs. Try again later.'**
+  String get errorsPinLocked;
+
+  /// No description provided for @errorsPinNotSet.
+  ///
+  /// In en, this message translates to:
+  /// **'This customer hasn\'t set a wallet PIN yet.'**
+  String get errorsPinNotSet;
+
+  /// No description provided for @errorsCustomerNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'No PharmaCash wallet for this number yet.'**
+  String get errorsCustomerNotFound;
+
+  /// No description provided for @errorsChannelDisabled.
+  ///
+  /// In en, this message translates to:
+  /// **'This sign-in method is turned off.'**
+  String get errorsChannelDisabled;
+
+  /// No description provided for @errorsCreditNotCancellable.
+  ///
+  /// In en, this message translates to:
+  /// **'The customer can already use these rupees, so it can\'t be undone.'**
+  String get errorsCreditNotCancellable;
+
+  /// No description provided for @errorsCreditAlreadyCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'This was already undone.'**
+  String get errorsCreditAlreadyCancelled;
+
+  /// No description provided for @errorsRedemptionAlreadyReversed.
+  ///
+  /// In en, this message translates to:
+  /// **'This payment was already reversed.'**
+  String get errorsRedemptionAlreadyReversed;
+
+  /// No description provided for @errorsDuplicateRequest.
+  ///
+  /// In en, this message translates to:
+  /// **'This was already sent. Check before trying again.'**
+  String get errorsDuplicateRequest;
+
+  /// No description provided for @errorsActivationInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'That activation code isn\'t right.'**
+  String get errorsActivationInvalid;
+
+  /// No description provided for @errorsActivationExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'This code has expired. Ask at the pharmacy for a new one.'**
+  String get errorsActivationExpired;
+
+  /// No description provided for @errorsWeakPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a PIN that\'s harder to guess.'**
+  String get errorsWeakPin;
+
+  /// No description provided for @customerPinLoginFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'That number and PIN don\'t match.'**
+  String get customerPinLoginFailed;
+
+  /// No description provided for @validationPin.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter 4 digits.'**
+  String get validationPin;
+
+  /// No description provided for @validationAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter an amount.'**
+  String get validationAmount;
+
+  /// No description provided for @validationOtp.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the 6-digit code.'**
+  String get validationOtp;
+
+  /// No description provided for @validationActivationCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the 8-character code.'**
+  String get validationActivationCode;
 }
 
 class _AppLocalizationsDelegate

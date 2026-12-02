@@ -276,5 +276,460 @@
   "validationBranchCode": "Use 2–32 capital letters, numbers or dashes.",
   "validationBranchesRequired": "Pick at least one branch.",
   "offlineTitle": "You're offline",
-  "offlineBody": "PharmaCash needs the internet to sign in and save changes. It'll work again as soon as you're back online."
+  "offlineBody": "PharmaCash needs the internet to sign in and save changes. It'll work again as soon as you're back online.",
+  "welcomeTitle": "Who's using PharmaCash?",
+  "welcomeSubtitle": "Choose once — you can switch later.",
+  "welcomeCustomerTitle": "I'm a customer",
+  "welcomeCustomerHint": "See your PharmaCash and pay at the counter.",
+  "welcomeStaffTitle": "I work at the pharmacy",
+  "welcomeStaffHint": "Sign in to the counter.",
+  "switchToCustomer": "Use as a customer",
+  "switchToStaff": "Pharmacy staff sign-in",
+  "navMoney": "Money",
+  "navWallet": "Wallet",
+  "navPay": "Pay",
+  "counterGive": "Give rupees",
+  "counterGiveHint": "Reward a customer's purchase",
+  "counterTake": "Take payment",
+  "counterTakeHint": "Customer pays with PharmaCash",
+  "counterBalance": "Your balance {amount}",
+  "@counterBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "counterNeedsBranch": "Choose the branch you're working at first.",
+  "customerReady": "Ready to use",
+  "customerArriving": "Arriving",
+  "customerExpiringSoon": "{amount} expires soon",
+  "@customerExpiringSoon": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "customerNew": "New customer",
+  "customerNewHint": "Their wallet is created with this first give.",
+  "customerNameLabel": "Customer's name",
+  "customerPhoneLabel": "Customer's mobile number",
+  "counterFind": "Find customer",
+  "amountLabel": "Amount",
+  "amountOther": "Other amount",
+  "amountYourBalance": "Your balance {amount}",
+  "@amountYourBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "amountMaxPerGive": "Most per give {amount}",
+  "@amountMaxPerGive": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "giveTitle": "Give PharmaCash",
+  "giveSubmit": "Give {amount}",
+  "@giveSubmit": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "giveDoneTitle": "{amount} given",
+  "@giveDoneTitle": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "giveDoneUsable": "Usable from {when}",
+  "@giveDoneUsable": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "giveDoneExpires": "Expires {date}",
+  "@giveDoneExpires": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "giveUndo": "Undo",
+  "giveUndoConfirmTitle": "Undo this give?",
+  "giveUndoConfirmBody": "The {amount} goes back to your balance. The customer won't get it.",
+  "@giveUndoConfirmBody": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "giveUndone": "Undone. {amount} is back in your balance.",
+  "@giveUndone": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "giveAppCode": "App code for the customer",
+  "giveAppCodeHint": "They use it once to set up the PharmaCash app.",
+  "giveAppCodeValid": "Valid until {when}",
+  "@giveAppCodeValid": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "giveAppCodeMessage": "Your PharmaCash code: {code}\nOpen the PharmaCash app, choose \"I have a code from the pharmacy\" and enter your mobile number with this code.",
+  "@giveAppCodeMessage": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "giveAnother": "Give another",
+  "stampGiven": "GIVEN",
+  "stampPaid": "PAID",
+  "collectTitle": "Take payment",
+  "collectScan": "Scan QR",
+  "collectPhone": "Phone number",
+  "collectScanHint": "Point the camera at the customer's PharmaCash QR.",
+  "collectCameraDenied": "Camera access is off. Allow it in Settings, or use the phone number.",
+  "collectCameraUnavailable": "No camera available here. Use the phone number instead.",
+  "collectUsePhone": "Use phone number",
+  "collectAll": "All {amount}",
+  "@collectAll": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "collectSubmit": "Take {amount}",
+  "@collectSubmit": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "collectSendCode": "Send code to customer",
+  "collectAskPin": "Ask for the customer's PIN",
+  "collectCodeTitle": "Enter the customer's code",
+  "collectCodeHint": "We sent a 6-digit code to the customer on WhatsApp.",
+  "collectCodeExpires": "Code expires in {time}",
+  "@collectCodeExpires": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "collectPinTitle": "Customer enters their PIN",
+  "collectPinHint": "Hand the phone to the customer.",
+  "collectConfirm": "Confirm payment",
+  "collectDoneTitle": "{amount} paid",
+  "@collectDoneTitle": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "collectDoneRemaining": "{amount} left in their wallet",
+  "@collectDoneRemaining": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "collectAnother": "Take another payment",
+  "walletTitle": "Your PharmaCash",
+  "walletBalanceHint": "Rupees you can give to customers",
+  "walletRecent": "Recent",
+  "walletEmpty": "Nothing yet",
+  "walletEmptyHint": "Ask your owner to send you PharmaCash to give.",
+  "ledgerIssue": "Received from owner",
+  "ledgerRecall": "Taken back by owner",
+  "ledgerGive": "Given to customer",
+  "ledgerGiveCancel": "Give undone",
+  "ledgerRedeem": "Customer paid",
+  "ledgerRedeemReverse": "Payment reversed",
+  "ledgerBy": "by {name}",
+  "@ledgerBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "ledgerBalanceAfter": "Balance {amount}",
+  "@ledgerBalanceAfter": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "moneyTitle": "Money",
+  "moneySubtitle": "PharmaCash across your pharmacies",
+  "moneyDays7": "7 days",
+  "moneyDays30": "30 days",
+  "moneyDays90": "90 days",
+  "moneyGiven": "Given",
+  "moneyRedeemed": "Spent by customers",
+  "moneyExpired": "Expired",
+  "moneyIssued": "Created",
+  "moneyStaffFloat": "With staff",
+  "moneyCustomerAvailable": "Ready with customers",
+  "moneyCustomerPending": "Arriving",
+  "moneyCustomers": "Customers",
+  "moneyNewCustomers": "{count} new",
+  "@moneyNewCustomers": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "moneyByBranch": "By branch",
+  "moneyStaff": "Staff balances",
+  "moneySend": "Send rupees",
+  "moneyTakeBack": "Take back",
+  "moneySendTitle": "Send rupees to {name}",
+  "@moneySendTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "moneyTakeBackTitle": "Take back from {name}",
+  "@moneyTakeBackTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "moneyNote": "Note",
+  "moneySent": "{amount} sent to {name}",
+  "@moneySent": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "moneyTakenBack": "{amount} taken back from {name}",
+  "@moneyTakenBack": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "moneyLedger": "All movements",
+  "moneyFilterAll": "All",
+  "moneyLoadMore": "Load more",
+  "moneyReverse": "Reverse",
+  "moneyReverseTitle": "Reverse this payment?",
+  "moneyReverseHint": "The customer gets the rupees back.",
+  "moneyReverseReason": "Reason",
+  "moneyReversed": "Payment reversed",
+  "moneyMaxGive": "Most per give",
+  "moneyMaxGiveHint": "Leave empty for no limit.",
+  "moneyNoLimit": "No limit",
+  "moneySaved": "Saved",
+  "moneyLast30": "Last 30 days",
+  "customerLoginTitle": "Your PharmaCash",
+  "customerLoginSubtitle": "Sign in with your mobile number to see your rupees and pay at the counter.",
+  "customerSendCode": "Send code on WhatsApp",
+  "customerCodeLabel": "6-digit code",
+  "customerCodeSent": "We sent a code to {phone} on WhatsApp.",
+  "@customerCodeSent": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "customerResendIn": "Send again in {seconds}s",
+  "@customerResendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "customerResend": "Send again",
+  "customerVerify": "Sign in",
+  "customerChangeNumber": "Change number",
+  "customerHaveCode": "I have a code from the pharmacy",
+  "customerActivateTitle": "Set up with your code",
+  "customerActivationCode": "Code from the pharmacy",
+  "customerChoosePin": "Choose a 4-digit PIN",
+  "customerConfirmPin": "Type the PIN again",
+  "customerPinMismatch": "The PINs don't match.",
+  "customerActivate": "Set up wallet",
+  "customerPinLogin": "Sign in with PIN",
+  "customerPin": "PIN",
+  "customerReadyToUse": "ready to use",
+  "customerWalletEmptyTitle": "No PharmaCash yet",
+  "customerWalletEmptyHint": "Shop at our pharmacies to earn rupees for your next visit.",
+  "customerArrives": "{amount} arrives {when}",
+  "@customerArrives": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "customerArrivesIn": "in {time}",
+  "@customerArrivesIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "customerExpiringNote": "{amount} expires on {date}. Use it soon.",
+  "@customerExpiringNote": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "customerPayCta": "Pay at the counter",
+  "customerRupees": "Your rupees",
+  "customerLotFrom": "From {branch}",
+  "@customerLotFrom": {
+    "placeholders": {
+      "branch": {
+        "type": "String"
+      }
+    }
+  },
+  "customerLotExpires": "Expires {date}",
+  "@customerLotExpires": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "customerLotArrives": "Usable from {when}",
+  "@customerLotArrives": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "customerActivity": "Activity",
+  "activityReceived": "Received",
+  "activitySpent": "Paid",
+  "activityCancelled": "Cancelled",
+  "activityRefunded": "Refunded",
+  "customerPayTitle": "Show this at the counter",
+  "customerPayHint": "The pharmacist scans it to take your payment.",
+  "customerPayRefreshing": "New code in {seconds}s",
+  "@customerPayRefreshing": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "customerPayAvailable": "{amount} ready to use",
+  "@customerPayAvailable": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "customerMeCard": "Wallet card",
+  "customerNameField": "Your name",
+  "customerAddName": "Add your name",
+  "customerChangePin": "Change PIN",
+  "customerCurrentPin": "Current PIN",
+  "customerNewPin": "New PIN",
+  "customerPinChanged": "PIN changed",
+  "customerSignOut": "Sign out",
+  "timeTodayAt": "today at {time}",
+  "@timeTodayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timeTomorrowAt": "tomorrow at {time}",
+  "@timeTomorrowAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "errorsInsufficientFloat": "You don't have enough PharmaCash to give. Ask your owner to top you up.",
+  "errorsAmountTooLarge": "That's more than the most you can give in one go.",
+  "errorsCannotGiveToSelf": "You can't give PharmaCash to your own number.",
+  "errorsInsufficientBalance": "The customer doesn't have that much PharmaCash ready to use.",
+  "errorsQrInvalid": "This isn't a PharmaCash payment code.",
+  "errorsQrExpired": "This code has expired. Ask the customer to show a fresh one.",
+  "errorsQrUsed": "This code was already used. Ask for a fresh one.",
+  "errorsOtpInvalid": "That code isn't right.",
+  "errorsOtpExpired": "This code has expired. Start again.",
+  "errorsOtpTooManyAttempts": "Too many wrong tries. Start again.",
+  "errorsOtpRateLimited": "Too many codes. Please wait a little and try again.",
+  "errorsOtpSendFailed": "Couldn't send the WhatsApp code. Try again.",
+  "errorsPinInvalid": "That PIN isn't right.",
+  "errorsPinLocked": "Too many wrong PINs. Try again later.",
+  "errorsPinNotSet": "This customer hasn't set a wallet PIN yet.",
+  "errorsCustomerNotFound": "No PharmaCash wallet for this number yet.",
+  "errorsChannelDisabled": "This sign-in method is turned off.",
+  "errorsCreditNotCancellable": "The customer can already use these rupees, so it can't be undone.",
+  "errorsCreditAlreadyCancelled": "This was already undone.",
+  "errorsRedemptionAlreadyReversed": "This payment was already reversed.",
+  "errorsDuplicateRequest": "This was already sent. Check before trying again.",
+  "errorsActivationInvalid": "That activation code isn't right.",
+  "errorsActivationExpired": "This code has expired. Ask at the pharmacy for a new one.",
+  "errorsWeakPin": "Choose a PIN that's harder to guess.",
+  "customerPinLoginFailed": "That number and PIN don't match.",
+  "validationPin": "Enter 4 digits.",
+  "validationAmount": "Enter an amount.",
+  "validationOtp": "Enter the 6-digit code.",
+  "validationActivationCode": "Enter the 8-character code."
 }
